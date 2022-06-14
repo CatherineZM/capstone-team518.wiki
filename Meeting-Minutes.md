@@ -8,7 +8,7 @@
   * Search for datasets online
   * look for papers on the detection of values/morals etc
   * Watch the lectures and do the assignment 5
-  * [hugging face](http://huggingface.co/): Easy to use the existing models on there and plug into the things you wanna do. Can be built on top of APS360 knowledge. (Transformer topic for example) Example of NLP: DALL-E mini: generating images from a sentence
+  * [hugging face](http://huggingface.co/): Easy to use the existing models on there and plug into the things you wanna do. Can be built on top of APS360 knowledge. Example of NLP: DALL-E mini: generating images from a sentence <br> To start with, use [the introduction of transformer's quick tour](http://huggingface.co/docs/transformers/quicktour).
   * Textbook for reference: When there are questions about terms this would be a good place to look at: (for the textbook level of explanation)
   * [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/)
   * When will the next meeting be?
