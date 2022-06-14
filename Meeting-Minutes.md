@@ -18,14 +18,14 @@
 ### To do:
 * Make our own statements:
   * Write 50 → label own statements → 20 to others to label
-  * June 20th: Write 50 statements + labels
-  * June 27th: exchange statements + label others
+  * ddl June 20th: Write 50 statements + labels
+  * ddl June 27th: exchange statements + label others
 * Lecture 18, 19, 20 and assignment 5:
-  * July 11th
+  * ddl July 11th
 * Dataset/Paper research
-  * July 18th
-  * Jesse, Scott: Dataset
-  * Cath, Eric: Paper
+  * ddl July 18th
+  * Jesse, Scott: Dataset research
+  * Cath, Eric: Paper research
 
 ## April 19th
 
