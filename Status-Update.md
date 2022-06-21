@@ -1,5 +1,14 @@
 ## June 21st
 * All finished 50 statements and labels
 
+###To do:
+* ddl June 27th: exchange statements + label others' statements
+* Lecture 18, 19, 20 and assignment 5:
+  * ddl July 11th
+* Dataset/Paper research
+  * ddl July 18th
+  * Jesse, Scott: Dataset research
+  * Cath, Eric: Paper research
+
 ## June 13th
 * All finished readings on NYT article and Chapter 1-7 of Motivational Interviewing
