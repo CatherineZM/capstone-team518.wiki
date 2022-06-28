@@ -1,7 +1,7 @@
 ## June 21st
 * All finished 50 statements and labels
 
-###To do:
+### To do:
 * ddl June 27th: exchange statements + label others' statements
 * Lecture 18, 19, 20 and assignment 5:
   * ddl July 11th
