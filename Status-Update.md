@@ -1,3 +1,14 @@
+## June 27th
+* All finished labelling each others' statements 
+
+### To do:
+* Lecture 18, 19, 20 and assignment 5:
+  * ddl July 11th
+* Dataset/Paper research
+  * ddl July 18th
+  * Jesse, Scott: Dataset research
+  * Cath, Eric: Paper research
+
 ## June 21st
 * All finished 50 statements and labels
 
