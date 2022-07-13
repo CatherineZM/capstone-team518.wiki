@@ -1,3 +1,15 @@
+## July 11th
+* All finished watching lecture recordings
+* Assignment 5 is in progress.
+
+### To do:
+* [Re-scheduled] Assignment 5:
+  * ddl July 18th
+* [Re-scheduled] Dataset/Paper research
+  * ddl July 25th
+  * Jesse, Scott: Dataset research
+  * Cath, Eric: Paper research
+
 ## June 27th
 * All finished labelling each others' statements 
 
