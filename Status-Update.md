@@ -3,9 +3,9 @@
 * Assignment 5 is in progress.
 
 ### To do:
-* [Re-scheduled] Assignment 5:
+* **[Re-scheduled]** Assignment 5:
   * ddl July 18th
-* [Re-scheduled] Dataset/Paper research
+* **[Re-scheduled]** Dataset/Paper research
   * ddl July 25th
   * Jesse, Scott: Dataset research
   * Cath, Eric: Paper research
