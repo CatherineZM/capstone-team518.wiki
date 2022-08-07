@@ -1,3 +1,12 @@
+## July 18th
+* Problem with Assignment 5. Reaching out for help.
+
+### To do: 
+* **[Re-scheduled]** Dataset/Paper research
+  * ddl August 3rd
+  * Jesse, Scott: Dataset research
+  * Cath, Eric: Paper research
+
 ## July 11th
 * All finished watching lecture recordings
 * Assignment 5 is in progress.
