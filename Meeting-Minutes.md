@@ -27,7 +27,7 @@
 * Side Note: Some helpful lecture videos for career path (https://www.eecg.utoronto.ca/~jayar/SoftwareLectures/)
 
 ### To do:
-* Label other people's statement again in a combination of with and without values set
+* Label other people's statements again in a combination of with and without values set
 * Data collection research
 
 
