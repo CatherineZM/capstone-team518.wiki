@@ -11,7 +11,7 @@
   * Review again for another person and try again to practice labelling
 * Dataset research
   * The hate speech from corona
-  * The labelled date from some of the NLP projects are tricky. The corona one 
+  * The labelled data from some of the NLP projects are tricky. The corona one 
   * A dataset about the dating abuse problem from a clinic 
   * ValueNet
 * Important things for data collection:
