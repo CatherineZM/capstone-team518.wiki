@@ -1,12 +1,16 @@
 ## August 15th Team Meeting
 
+* Pytorch tutorial (DDL: Sep 1st)
+
 Our Data
 * Categorize 100 values from Motivational Interviewing.
 * Edit our 200 statements' labels based on the categories
 * Re-label other people's statements
 
 Other Data
-* 
+* Need to ask prof about categorizing (10 human values from Schwartz: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc): Are these 10 enough? Should we have more detailed categories? 
+
+Next Meeting with prof: Sep 8th or 9th
 
 ## August 11th
 
