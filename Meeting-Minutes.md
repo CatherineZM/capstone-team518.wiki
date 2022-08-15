@@ -1,3 +1,13 @@
+## August 15th Team Meeting
+
+Our Data
+* Categorize 100 values from Motivational Interviewing.
+* Edit our 200 statements' labels based on the categories
+* Re-label other people's statements
+
+Other Data
+* 
+
 ## August 11th
 
 ### Status Updates
