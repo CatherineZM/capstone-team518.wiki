@@ -1,3 +1,12 @@
+## September 8th
+* All finished PyTorch tutorial.
+
+### To do: 
+* Re-write statements
+  * DDL Sep 10th
+* Re-label statements (for all other team members)
+  * DDL Sep 12th
+
 ## July 18th
 * Problem with Assignment 5. Reaching out for help.
 
