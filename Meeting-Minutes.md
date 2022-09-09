@@ -1,3 +1,8 @@
+## September 8th Team Meeting
+
+* Re-write 25 statements with value using the 10 categorizes (DDL: Sep 10th)
+* Re-label each other's statements (DDL: Sep 12th)
+
 ## August 15th Team Meeting
 
 * Pytorch tutorial (DDL: Sep 1st)
