@@ -4,6 +4,7 @@
 * Re-label each other's statements (DDL: Sep 12th)
 
 10 categories:
+
 ![Screen Shot 2022-08-15 at 5 07 06 PM](https://user-images.githubusercontent.com/49298813/189508704-aa578bea-9995-433a-801f-e352590b5f45.png)
 
 ## August 15th Team Meeting
