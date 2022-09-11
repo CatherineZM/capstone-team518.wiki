@@ -1,7 +1,10 @@
 ## September 8th Team Meeting
 
-* Re-write 25 statements with value using the 10 categorizes (DDL: Sep 10th)
+* Re-write 25 statements with value using the 10 categories (DDL: Sep 10th)
 * Re-label each other's statements (DDL: Sep 12th)
+
+10 categories:
+![Screen Shot 2022-08-15 at 5 07 06 PM](https://user-images.githubusercontent.com/49298813/189508704-aa578bea-9995-433a-801f-e352590b5f45.png)
 
 ## August 15th Team Meeting
 
