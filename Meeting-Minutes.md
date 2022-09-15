@@ -12,6 +12,7 @@
   * Zero-shot learning: tell the product what the user wants and it will just work. It was trained by massive text but not on specific task. What it's using is to predict the next word. 
 
 Next Step:
+* Draft proposal (Due on Sep 20th)
 * Check ValueNet Label
 * Discussion for our own statements
 * Get all the data labelled (collection and our own)
