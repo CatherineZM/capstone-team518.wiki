@@ -2,6 +2,9 @@
 
 * Re-write 25 statements with value using the 10 categories (DDL: Sep 10th)
 * Re-label each other's statements (DDL: Sep 12th)
+* Organize the data from ValueNet for usage (DDL:Sep 23rd)
+* Research and decide the baseline model
+*** Draft Proposal (Proposal DDL: Sep 20th)**
 
 10 categories:
 
