@@ -4,7 +4,7 @@
 * Re-label each other's statements (DDL: Sep 12th)
 * Organize the data from ValueNet for usage (DDL:Sep 23rd)
 * Research and decide the baseline model
-*** Draft Proposal (Proposal DDL: Sep 20th)**
+* Course Requirement: **Draft Proposal** (Proposal DDL: Sep 20th)
 
 10 categories:
 
