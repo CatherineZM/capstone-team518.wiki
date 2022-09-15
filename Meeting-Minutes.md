@@ -1,3 +1,22 @@
+## September 15th
+1. Use multiple labels per statements:
+  * Pro: more information for the model to learn
+  * Side Note: MTurk, Prolific (tools for cheap labour/research data)
+2. Multi label classification: propose: use a number on each value (use threshold to decide whether there is value or not) 
+  * Our threshold don't need to be very high
+  * False positive is better for us than false negative
+  * Note: AUROC (Area Under Receiver Operating Characteristic curve) proves that threshold allow to trade false negative to false positive
+3. Usage for our model: use the value in context of smoking, to ask the patient to think about this value and expand on this. Once got a value / values, the chatbot will ask a question and lead the patient/user to think deeper about this value. It would be embedded onto a chatbot or similar product.
+4. GPT3 Playground:
+  * Few-shot learning: no need for many samples. Just use a few samples to teach the model
+  * Zero-shot learning: tell the product what the user wants and it will just work. It was trained by massive text but not on specific task. What it's using is to predict the next word. 
+
+Next Step:
+* Check ValueNet Label
+* Discussion for our own statements
+* Get all the data labelled (collection and our own)
+* look into models: BERT, KNN etc. 
+
 ## September 8th Team Meeting
 
 * Re-write 25 statements with value using the 10 categories (DDL: Sep 10th)
