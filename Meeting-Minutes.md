@@ -11,7 +11,7 @@
   * Few-shot learning: no need for many samples. Just use a few samples to teach the model
   * Zero-shot learning: tell the product what the user wants and it will just work. It was trained by massive text but not on specific task. What it's using is to predict the next word. 
 
-Next Step:
+### Next Step:
 * Draft proposal (Due on Sep 20th)
 * Discussion for our own statements (Email to ask if we need to check if the value is positive or negative) 
 * Check ValueNet Label
