@@ -12,6 +12,11 @@
   * RNN: Scott
   * KNN: Catherine
 
+* To Do:
+  * Baseline Model discussion
+  * Research on models + discussion
+  * More data collection and process
+
 ## September 8th
 * All finished PyTorch tutorial.
 
