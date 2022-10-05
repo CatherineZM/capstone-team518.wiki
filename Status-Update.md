@@ -1,3 +1,17 @@
+## October 6th
+* Made decision on how to label our statements: 
+  * target each value:
+    * 0: doesn't have this value
+    * 1: have this value in a positive way
+    * -1: have this value in a negative way
+* Discussed our statements and made the final decisions on our own labels
+* Validated 100 statements from each value set in ValueNet and verified they are correct
+* Model research in progress, still need discussion:
+  * Language Model: Eric
+  * CNN: Jesse
+  * RNN: Scott
+  * KNN: Catherine
+
 ## September 8th
 * All finished PyTorch tutorial.
 
