@@ -13,7 +13,7 @@
 
 ### Next Step:
 * Draft proposal (Due on Sep 20th)
-* Discussion for our own statements (Email to ask if we need to check if the value is positive or negative) 
+* Discussion for our own statements (Do we need to check if the value is positive or negative) 
 * Check ValueNet Label
 * Get all the data labelled (collection and our own)
 * look into models: BERT, KNN etc. 
