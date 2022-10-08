@@ -1,19 +1,59 @@
+## October 6th
+1. Positive and Negative Values:
+  * Since we are using the value to motivate people, we do not need to have negative ones.
+  * Change the ones with negative values with the label no value so that the model can learn about that as well.
+  * **Make sure to mention this in our document**
+2. Models
+  * Ditch RNN and change it into research on BERT
+  * More about CNN: ECE1786F on Prof.Rose's website.
+    * Assignment 2 for the course is the new version of assignment 5 that we did. 
+    * Assignment 2 has a baseline model in there.
+    * Explore the baseline model: pick 100 random numbers -> find the closest 5 words of each number -> look at the patterns (subjective or objective etc.)
+    * Explore the GloVe embedding in there where you can use a button for backpropagation exploration.
+    * CNN: look for patterns through the kernel which is trained already. Then use each kernel to find the words. 
+3. Output from our model
+  * Step 1: Identify if there is a value or not, output yes or no
+  * Step 2: If yes, what is/are the value(s)
+  * A list of all 10 values with their percentage would be a good debug message to use.
+  * We should decide what's the threshold percentage ourselves.
+  * Find the likelihood of false positives and false negatives, and add it as a specification in our document.
+4. Application of our model
+  * We could output a couple of values and the user (either another product that generates a response or could be a person) would pick one and move the conversation towards/targetting this value. 
+  * **Note** This would also be proof that if we output the wrong one and the conversation moves in the wrong direction would not be a horrible thing. Motivational interviewing and values only push people towards making a decision, not making a decision for them.
+  * **The motivation** of the project is to help people who are suffering. Addiction is essentially just self-medication.
+  * In the end, we could build an interface to:
+    1. Ask a question (i.e: why are you studying here? What matters to you the most?)
+    2. Get an answer from a user
+    3. Report the value
+  * This could be achieved by a web application. We could either build one ourselves or use tools like Gradio.io
+5. Plan:
+  * We could do 2 classifiers: 1. identify if there is a value 2. Find what's the value
+  * Do a comparison with baseline (simple model) and models like CNN -> compare the output and the result of value or no value
+  * All of us should try the embedding with BERT to understand the process
+  * For the baseline model: average the embedding
+
+### Next Step:
+* Data processing of our own 200 statements and ValueNet statements: Scott Yu
+* More data collection and processing other than the ones above: Catherine Zhou
+* Build baseline model: Jesse Shao
+* Embedding and primary model research: Eric Liu
+
 ## September 15th
-1. Use multiple labels per statements:
+1. Use multiple labels per statement:
   * Pro: more information for the model to learn
   * Side Note: MTurk, Prolific (tools for cheap labour/research data)
-2. Multi label classification: propose: use a number on each value (use threshold to decide whether there is value or not) 
-  * Our threshold don't need to be very high
+2. Multi-label classification: propose: use a number on each value (use threshold to decide whether there is value or not) 
+  * Our threshold doesn't need to be very high
   * False positive is better for us than false negative
-  * Note: AUROC (Area Under Receiver Operating Characteristic curve) proves that threshold allow to trade false negative to false positive
-3. Usage for our model: use the value in context of smoking, to ask the patient to think about this value and expand on this. Once got a value / values, the chatbot will ask a question and lead the patient/user to think deeper about this value. It would be embedded onto a chatbot or similar product.
+  * Note: AUROC (Area Under Receiver Operating Characteristic curve) proves that threshold allows trading false negative to false positive
+3. Usage for our model: use the value in the context of smoking, to ask the patient to think about this value and expand on this. Once got a value/values, the chatbot will ask a question and lead the patient/user to think deeper about this value. It would be embedded into a chatbot or similar product.
 4. GPT3 Playground:
-  * Few-shot learning: no need for many samples. Just use a few samples to teach the model
-  * Zero-shot learning: tell the product what the user wants and it will just work. It was trained by massive text but not on specific task. What it's using is to predict the next word. 
+  * Few-shot learning: no need for many samples. Just use a few pieces to teach the model
+  * Zero-shot learning: tell the product what the user wants and it will just work. It was trained by massive text but not on a specific task. What it's using is to predict the next word. 
 
 ### Next Step:
 * Draft proposal (Due on Sep 20th)
-* Discussion for our own statements (Do we need to check if the value is positive or negative) 
+* Discussion for our statements (Do we need to check if the value is positive or negative) 
 * Check ValueNet Label
 * Get all the data labelled (collection and our own)
 * look into models: BERT, KNN etc. 
@@ -22,7 +62,7 @@
 
 * Re-write 25 statements with value using the 10 categories (DDL: Sep 10th)
 * Re-label each other's statements (DDL: Sep 12th)
-* Organize the data from ValueNet for usage (DDL:Sep 23rd)
+* Organize the data from ValueNet for usage (DDL: Sep 23rd)
 * Research and decide the baseline model
 * Course Requirement: **Draft Proposal** (Proposal DDL: Sep 20th)
 
@@ -49,7 +89,7 @@ Next Meeting with prof: Sep 8th or 9th
 ### Status Updates
 * Finished:
   * Make our statements (50 each, 200 in total)
-  * Lecture 18, 19, 20 and assignment 5
+  * Lectures 18, 19, 20 and assignment 5
   * Partial Dataset and Paper research
 * Reflection from the statement's exercise
   * How this would help us to identify the words/phrases standing for value
@@ -76,7 +116,6 @@ Next Meeting with prof: Sep 8th or 9th
 * Label other people's statements again in a combination of with and without values set
 * Data collection research
 
-
 ## June 13th
 
 * The goal of the project is to detect human value from a statement
@@ -87,7 +126,7 @@ Next Meeting with prof: Sep 8th or 9th
   * Search for datasets online
   * look for papers on the detection of values/morals etc
   * Watch the lectures and do assignment 5
-  * [hugging face](http://huggingface.co/): Easy to use the existing models on there and plug into the things you wanna do. Can be built on top of APS360 knowledge. Example of NLP: DALL-E mini: generating images from a sentence 
+  * [hugging face](http://huggingface.co/): Easy to use the existing models on there and plug into the things you want to do. Can be built on top of APS360 knowledge. Example of NLP: DALL-E mini: generating images from a sentence 
     * To start with, use [the introduction of transformer's quick tour](http://huggingface.co/docs/transformers/quicktour).
   * Textbook for reference: When there are questions about terms this would be an excellent place to look at: (for the textbook level of explanation) 
     * [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/)
@@ -99,7 +138,7 @@ Next Meeting with prof: Sep 8th or 9th
   * Write 50 → label own statements → 20 to others to label
   * DDL June 20th: Write 50 statements + labels
   * DDL June 27th: exchange statements + label others
-* Lecture 18, 19, 20 and assignment 5:
+* Lectures 18, 19, 20 and assignment 5:
   * DDL July 11th
 * Dataset/Paper research
   * DDL July 18th
@@ -112,7 +151,7 @@ Next Meeting with prof: Sep 8th or 9th
 * Requirements:
   * Meet every 2 weeks for an hour
   * Come with every time with what the work has done individually. Spend time before the meeting determines what you will say in the meetings to show what you have done. Prepare some points for what could we do next
-  * Discuss what would we do next during the meeting. Make sure to provide details for clear communication. Organize the thoughts and present them in a way that other people without knowledge understand. 
+  * Discuss what we would do next during the meeting. Make sure to provide details for clear communication. Organize the thoughts and present them in a way that other people without knowledge understand. 
   * All the planning needs to be done on a wiki every time
   * Every term there is one card to have a chance to cancel one meeting. 
 
