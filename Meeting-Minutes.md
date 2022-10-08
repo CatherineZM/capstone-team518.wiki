@@ -1,3 +1,10 @@
+## October 7th Proposal Meeting with Admin
+* Change the formatting of the reference list and tables to save more space
+* Add in costs and labour costs in the document
+* Clarify the ethical problem with possible application
+* Make the document strictly technical
+* Add more graphs or figures to illustrate (i.e: the graph in Appendix should be moved to the middle in the doc) 
+
 ## October 6th
 1. Positive and Negative Values:
   * Since we are using the value to motivate people, we do not need to have negative ones.
@@ -6,7 +13,7 @@
 2. Models
   * Ditch RNN and change it into research on BERT
   * More about CNN: ECE1786F on Prof.Rose's website.
-    * Assignment 2 for the course is the new version of assignment 5 that we did. 
+    * Assignment 2 for the course is our new version of assignment 5. 
     * Assignment 2 has a baseline model in there.
     * Explore the baseline model: pick 100 random numbers -> find the closest 5 words of each number -> look at the patterns (subjective or objective etc.)
     * Explore the GloVe embedding in there where you can use a button for backpropagation exploration.
@@ -33,6 +40,7 @@
   * For the baseline model: average the embedding
 
 ### Next Step:
+* **Important** Send the GitHub and our dataset to prof: Catherine Zhou
 * Data processing of our own 200 statements and ValueNet statements: Scott Yu
 * More data collection and processing other than the ones above: Catherine Zhou
 * Build baseline model: Jesse Shao
