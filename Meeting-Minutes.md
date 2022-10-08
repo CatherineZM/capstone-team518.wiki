@@ -12,7 +12,7 @@
   * **Make sure to mention this in our document**
 2. Models
   * Ditch RNN and change it into research on BERT
-  * More about CNN: ECE1786F on Prof.Rose's website.
+  * More about CNN: [ECE1786 on Prof.Rose's website](https://www.eecg.utoronto.ca/~jayar/ece1786.2022/).
     * Assignment 2 for the course is our new version of assignment 5. 
     * Assignment 2 has a baseline model in there.
     * Explore the baseline model: pick 100 random numbers -> find the closest 5 words of each number -> look at the patterns (subjective or objective etc.)
@@ -32,7 +32,7 @@
     1. Ask a question (i.e: why are you studying here? What matters to you the most?)
     2. Get an answer from a user
     3. Report the value
-  * This could be achieved by a web application. We could either build one ourselves or use tools like Gradio.io
+  * This could be achieved by a web application. We could either build one ourselves or use tools like [Gradio.io](https://gradio.app)
 5. Plan:
   * We could do 2 classifiers: 1. identify if there is a value 2. Find what's the value
   * Do a comparison with baseline (simple model) and models like CNN -> compare the output and the result of value or no value
