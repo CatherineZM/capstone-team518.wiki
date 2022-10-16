@@ -7,7 +7,7 @@
 * Discussed our statements and made the final decisions on our own labels
 * Validated 100 statements from each value set in ValueNet and verified they are correct
 * Model research in progress, still need discussion:
-  * Language Model: Eric
+  * Pre-trained Model to get embeddings: Eric
   * CNN: Jesse
   * RNN: Scott
   * KNN: Catherine
