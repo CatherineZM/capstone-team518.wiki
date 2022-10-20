@@ -40,11 +40,17 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
         * Compare BERT Base with BERT Large
         * Compare BERT Uncased tokenization with BERT Cased tokenization
         * Determine if we need to use domain-specific BERT models
-        * Research other versions of the BERT model (ALBERT, DistilBERT) that use fewer parameters and increase computation efficiency
+        * Research other versions of the BERT model (ALBERT, DistilBERT) that use fewer parameters and increase computation efficiency.
       * Classifier model: CNN
         * Research the advantages of the CNN model over other models like RNN.
         * Conclude the steps of classification and determine the hyperparameters.
       * Research primary model architecture used in similar applications (Tag Recommendation for Online Q&A Communities based on BERT Pre-Training Technique)
+
+<img width="671" alt="截屏2022-10-16 下午6 27 31" src="https://user-images.githubusercontent.com/66462813/197031892-73f4bfdc-1ca9-4faa-8dda-64278c4a0f52.png">
+<img width="659" alt="截屏2022-10-16 下午7 42 50" src="https://user-images.githubusercontent.com/66462813/197031933-00e6e8de-3178-4050-a827-2f83b18cd3d2.png">
+
+<img width="714" alt="截屏2022-10-19 下午4 27 12" src="https://user-images.githubusercontent.com/66462813/197031917-690482ee-c613-4e4f-9040-2577ba22106d.png">
+
 
 ## October 6th
 
