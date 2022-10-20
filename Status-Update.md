@@ -1,4 +1,32 @@
+### The 10 Values Categories from Schwartz's Theory: 
+![Screen Shot 2022-08-15 at 5 07 06 PM](https://user-images.githubusercontent.com/49298813/189508704-aa578bea-9995-433a-801f-e352590b5f45.png)
+
+Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
+***
+
+## October 20th
+* Catherine:
+  * Task: Send the GitHub and our dataset to prof
+    * Task done. Also asked prof's advice on whether we should use 1 classifier or 2 classifiers: 
+![Screen Shot 2022-10-20 at 1 44 41 PM](https://user-images.githubusercontent.com/49298813/197020799-696eb16a-052b-470e-8a9b-e9dd78a25428.png)
+    * Team discussion decided that we will use 2 classifiers. 
+  * Task: More data collection and processing other than the ones above
+    * Wrote a web crawling script to extract contents from websites
+    * In order to collect more statements with value:
+      * Looked for websites with quotes and interviews on different topics.
+      * Extracted contents from websites using the web crawling script: 
+![Screen Shot 2022-10-20 at 1 49 04 PM](https://user-images.githubusercontent.com/49298813/197021593-76b0490f-056b-41f1-a5d1-db99bea7cbe7.png)
+      * Example: 
+![Screen Shot 2022-10-20 at 1 51 15 PM](https://user-images.githubusercontent.com/49298813/197022044-7c57e374-dfec-48f9-b46f-9b8d4aa5e003.png)
+    * In order to collect more statements without value:
+      * Looked for statements with scientific facts
+      * Extracted contents from websites using the web crawling script: 
+![Screen Shot 2022-10-20 at 1 52 10 PM](https://user-images.githubusercontent.com/49298813/197022181-d645d866-3464-4695-9b1b-4683ba95b2d7.png)
+    * Found ~100 for each one of the 10 values and facts. Will collect more.
+
 ## October 6th
+
+
 * Made decision on how to label our statements: 
   * target each value:
     * 0: doesn't have this value
