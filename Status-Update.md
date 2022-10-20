@@ -5,6 +5,11 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ***
 
 ## October 20th
+* Scott:
+  * Merged our dataset to the ValueNet dataset
+    * changed all the -1 values to 0).
+  * Programmed data processing functions that takes input of .csv files and output dataset into (‘statement’, ‘value’ ‘label’) format
+   * Divided our dataset into training, validation, test and overfitting in 70, 20, 5, 5 proportion.
 * Catherine:
   * Task: Send the GitHub and our dataset to prof
     * Task done. Also asked prof's advice on whether we should use 1 classifier or 2 classifiers: 
