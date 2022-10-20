@@ -29,7 +29,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 <img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
 
-* Looked into ECE1786 and started doing A2
+* Looked into ECE1786 and started doing A2.
 
 * Researched baseline model and decided to use the same baseline model as the one in A2.
 
