@@ -38,16 +38,13 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
       * Pre-trained model to get statement embeddings: BERT Large Model with Uncase WordPiece tokenization
         * Research the advantages of the BERT model over other static embedding representations and transformer models.
         * Compare BERT Base with BERT Large
-<img width="671" alt="截屏2022-10-16 下午6 27 31" src="https://user-images.githubusercontent.com/66462813/197031588-08195293-f9cf-4ac3-8401-4053f8a60ec5.png">
-
         * Compare BERT Uncased tokenization with BERT Cased tokenization
         * Determine if we need to use domain-specific BERT models
         * Research other versions of the BERT model (ALBERT, DistilBERT) that use fewer parameters and increase computation efficiency
-
       * Classifier model: CNN
         * Research the advantages of the CNN model over other models like RNN.
         * Conclude the steps of classification and determine the hyperparameters.
-      * Research primary model architecture used in the similar application (Tag Recommendation for Online Q&A Communities based on BERT Pre-Training Technique)
+      * Research primary model architecture used in similar applications (Tag Recommendation for Online Q&A Communities based on BERT Pre-Training Technique)
 
 ## October 6th
 
