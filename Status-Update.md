@@ -24,6 +24,15 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ![Screen Shot 2022-10-20 at 1 52 10 PM](https://user-images.githubusercontent.com/49298813/197022181-d645d866-3464-4695-9b1b-4683ba95b2d7.png)
     * Found ~100 for each one of the 10 values and facts. Will collect more.
 
+* Jesse:
+ * Researched CNN model. Found a potential implementation:
+
+<img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
+
+* Looked into ECE1786 and started doing A2
+
+* Researched baseline model and decided to use the same baseline model as the one in A2.
+
 ## October 6th
 
 
