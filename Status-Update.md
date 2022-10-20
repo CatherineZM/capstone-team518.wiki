@@ -41,6 +41,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
         * Compare BERT Uncased tokenization with BERT Cased tokenization
         * Determine if we need to use domain-specific BERT models
         * Research other versions of the BERT model (ALBERT, DistilBERT) that use fewer parameters and increase computation efficiency.
+        
       * Classifier model: CNN
         * Research the advantages of the CNN model over other models like RNN.
         * Conclude the steps of classification and determine the hyperparameters.
