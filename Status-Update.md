@@ -34,9 +34,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
    * Researched baseline model and decided to use the same baseline model as the one in A2.
 
 * Eric
-   * Research primary model and determine its architecture
+   * Research the primary model and determine its architecture
       * Pre-trained model to get statement embeddings: BERT Large Model with Uncase WordPiece tokenization
-        * Research the advantages of the BERT model over other static embedding representations and transformer models.
+        * Research the advantages of the BERT model over other static word representations and transformer models.
         * Compare BERT Base with BERT Large
         * Compare BERT Uncased tokenization with BERT Cased tokenization
         * Determine if we need to use domain-specific BERT models
