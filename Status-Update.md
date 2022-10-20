@@ -34,6 +34,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Researched baseline model and decided to use the same baseline model as the one in A2.
 
 * Eric
+   * Research primary model
     * Pre-trained model to get statement embeddings: BERT Large Model with Uncase WordPiece tokenization
       * Research the advantages of the BERT model over other static embedding representations and transformer models.
       * Compare BERT Base with BERT Large
