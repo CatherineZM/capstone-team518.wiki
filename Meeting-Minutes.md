@@ -1,3 +1,32 @@
+## October 20th
+1. Status Update:
+
+* Scott: 
+ * Why split train test and validation in the 70, 10, 10, and 15? - Research on the split
+ * Fine tuning a big language model. Example: fine-tune a GBT
+* Catherine: more data because we want greater data variety
+* Eric:
+ * Contextual embedding cannot be directly obtained from BERT(?)
+ * Contextual embedding is in the middle of BERT. 
+ * The embedding that BERT uses is happening at the same time when BERT is trained. Then it can be thrown into CNN.
+ * RoBERTa only does the mask languaging modelling (Compared with BERT)
+ * Find out the Google collab hardware specification and that would help decide what kind of BERT we use. We can do a tryout on hugging faces and start from small to choose. 
+ * Case information might be relevant since it could be a name and that would change the relevance of the value
+   * Does case information need more tokens? - Yes. (Find out more about it)
+ * Use the non-original ones since a lot of aspects are better but it only costs a little bit of accuracy. (Talk about the pros and cons to justify the conclusions)
+2. Resources and suggestions: 
+* There are more lectures and notes from the course website now. It’s relevant and helpful to our project. The assignments are very helpful to go over. 
+* Hugging face shows fine-tuning as well. (Fine tuning: have a trained thing and chop off the last part to add in our own things) 
+* At least one of the members needs to be good at the fine tuning/pipeline so huggingface.transformers to look over the content. there are instructions to dig deeper and learn more. And also go over lecture 1 better than before. 
+* **CNN should be the baseline.** Whichever BERT should be part of the primary model. 
+3. Phrase the network (MLP): 
+* the First kind is to re-trained the whole thing 
+* Second way is to tell them to not change the parameters in the network or change specific parameter of the parameters (do NOT do backpropagation to the smart-trained model) 
+* Third choice to use lower learning rate and let it go pass the MLP a little bit. 
+
+* Maybe add some extra layers slowly so it will gradually shrink down. 
+* MLP is the classification head 
+
 ## October 7th Proposal Meeting with Admin
 * Change the formatting of the reference list and tables to save more space
 * Add in costs and labour costs in the document
