@@ -1,8 +1,24 @@
-### The 10 Values Categories from Schwartz's Theory: 
+## The 10 Values Categories from Schwartz's Theory: 
 ![Screen Shot 2022-08-15 at 5 07 06 PM](https://user-images.githubusercontent.com/49298813/189508704-aa578bea-9995-433a-801f-e352590b5f45.png)
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+## November 3rd
+* Catherine: Data processing
+  * All data including: datasets from valueNet, datasets from our own statements and datasets from web-crawling are all merged
+  * Split them into: 
+    | Dataset | Percentage |
+    | ------- | ---------- |
+    | Training | 75% |
+    | Validation | 10% |
+    | Test | 10% |
+    | Overfit | 2% |
+  * 
+* Scott: Training loop
+
+* Jesse: Baseline Model
+
+* Eric: Primary Model
 
 ## October 20th
 * Scott:
