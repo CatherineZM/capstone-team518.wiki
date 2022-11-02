@@ -17,6 +17,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Scott: Training loop
 
 * Jesse: Baseline Model
+  * Researched CNN model. Found a potential implementation: <img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
+
+   * Researched baseline model and decided to use the same baseline model as the one in A2.
 
 * Eric: Primary Model
 
