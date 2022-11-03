@@ -34,6 +34,8 @@ output = []
 for value in value_list:
   # Format the input
   input = '[' + value + ']' + test_statement
+  
+  # The model will output a numerical number in [0, 1]
   value_output = model(input)
   if( value_output > threshold ): output.append(value)
 ```
