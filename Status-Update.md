@@ -54,6 +54,22 @@ So the output would be a list of values that this statement has.
    * Researched baseline model and decided to use the same baseline model as the one in A2.
 
 ### Eric: Primary Model
+  * Implemented three versions of BERT model
+  * Bert base model
+    * Model class: BertForSequenceClassification
+    * Pre-trained model: bert-base-cased
+    * Tokenizer: BertTokenizer
+    * bert-base-cased: Pretrained model on English language using a masked language modeling (MLM) objective and Next sentence prediction (NSP)
+  * DistilBert model
+    * Model class: DistilBertForSequenceClassification
+    * Pre-trained model: distilbert-base-cased
+    * Tokenizer: DistilBertTokenizer
+    * distilbert-base-cased: This model is a distilled version of the [BERT base model](https://huggingface.co/bert-base-cased). Pretrained with three objectives: Distillation loss, Masked language modeling (MLM), and Cosine embedding loss
+  * Albert model
+    * Model class: AlbertForSequenceClassification
+    * Pre-trained model: albert-base-v2
+    * Tokenizer: AlbertTokenizer
+    * albert-base-v2: Pretrained model on English language using a masked language modeling (MLM) objective and Sentence Ordering Prediction (SOP). Note this model, as all ALBERT models, is uncased: it does not make a difference between english and English.
 
 ## October 20th
 ### Scott:
