@@ -41,9 +41,12 @@ for value in value_list:
 ```
 So the output would be a list of values that this statement has.
 
-* Finished writing a base function to process an input statement to required format and obtain output
+* Finished writing a base function to process an input statement to the required format and obtain output
   
 ### Scott: Training loop
+* Using the Hugginface built-in API and NumPy for calculating the loss for backwardation to build the fine-tuning training loop. 
+* This is still under development
+* Questions: Are we allowed to use HugginFace API for the training loop?
 
 ### Jesse: Baseline Model
   * Researched CNN model. Found a potential implementation: <img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
