@@ -4,8 +4,12 @@
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
 ## November 3rd
-* Catherine: Data processing
-  * All data including: datasets from valueNet, datasets from our own statements and datasets from web-crawling are all merged
+### Catherine: 
+* Data processing
+  * Data format: `[<Value Name>]<Statement> <Label>`
+    
+    For example: `['[ACHIEVEMENT]Tomorrow I will audition my singing in a talent show.' 1]`
+  * All data including datasets from valueNet, datasets from our own statements and datasets from web crawling are all merged
   * Split them into: 
     | Dataset | Percentage |
     | ------- | ---------- |
@@ -13,24 +17,45 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     | Validation | 10% |
     | Test | 10% |
     | Overfit | 2% |
-  * 
-* Scott: Training loop
+  * Dataset information (print from function): ![Screen Shot 2022-11-03 at 12 47 01 AM](https://user-images.githubusercontent.com/49298813/199649779-aca85c3b-5be6-4f92-878e-64699e31a3b6.png)
 
-* Jesse: Baseline Model
+* Logic for training and testing
+```
+value_list = ['ACHIEVEMENT', 'BENEVOLENCE', 'CONFORMITY', 'HEDONISM', 'POWER', 
+     'SECURITY', 'SELF-DIRECTION', 'TRADITION', 'STIMULATION', 'UNIVERSALISM']
+
+# Train model for each value's dataset
+for each_value_dataset from 10_value_datasets:
+   train_model(each_value_dataset)
+
+# Test model
+test_statement = "This is a statement"
+output = []
+for value in value_list:
+  # Format the input
+  input = '[' + value + ']' + test_statement
+  value_output = model(input)
+  if( value_output > threshold ): output.append(value)
+```
+So the output would be a list of values that this statement has.
+  
+### Scott: Training loop
+
+### Jesse: Baseline Model
   * Researched CNN model. Found a potential implementation: <img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
 
    * Researched baseline model and decided to use the same baseline model as the one in A2.
 
-* Eric: Primary Model
+### Eric: Primary Model
 
 ## October 20th
-* Scott:
+### Scott:
   * Merged our dataset to the ValueNet dataset
     * Changed all the -1 values to 0.
   * Programmed data processing functions:
     * It takes input of .csv files and output dataset into (‘statement’, ‘value’ ‘label’) format. 
     * Divided our dataset into training, validation, test and overfitting in 70, 20, 5, 5 proportion.
-* Catherine:
+### Catherine:
   * Task: Send the GitHub and our dataset to prof
     * Task done. Also asked prof's advice on whether we should use 1 classifier or 2 classifiers: 
 ![Screen Shot 2022-10-20 at 1 44 41 PM](https://user-images.githubusercontent.com/49298813/197020799-696eb16a-052b-470e-8a9b-e9dd78a25428.png)
@@ -49,7 +74,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ![Screen Shot 2022-10-20 at 1 52 10 PM](https://user-images.githubusercontent.com/49298813/197022181-d645d866-3464-4695-9b1b-4683ba95b2d7.png)
     * Found ~100 for each one of the 10 values and facts. Will collect more.
 
-* Jesse:
+### Jesse:
    * Researched CNN model. Found a potential implementation:
 
 <img width="942" alt="Screen Shot 2022-10-20 at 2 25 34 PM" src="https://user-images.githubusercontent.com/59927679/197028458-dd93bd9b-a8e0-473a-b9e8-d42447ef7aff.png">
@@ -58,7 +83,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
    * Researched baseline model and decided to use the same baseline model as the one in A2.
 
-* Eric
+### Eric
    * Research the primary model and determine its architecture
       * Pre-trained model to get statement embeddings: BERT Large Model with Uncase WordPiece tokenization
         * Research the advantages of the BERT model over other static word representations and transformer models.
