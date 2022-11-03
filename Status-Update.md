@@ -5,7 +5,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ***
 ## November 3rd
 ### Catherine: 
-* Data processing
+* Data processing ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
   * Data format: `[<Value Name>]<Statement> <Label>`
     
     For example: `['[ACHIEVEMENT]Tomorrow I will audition my singing in a talent show.' 1]`
@@ -38,6 +38,8 @@ for value in value_list:
   if( value_output > threshold ): output.append(value)
 ```
 So the output would be a list of values that this statement has.
+
+* Finished code for processing an input statement to obtain output
   
 ### Scott: Training loop
 
