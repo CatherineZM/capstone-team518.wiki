@@ -54,7 +54,7 @@ So the output would be a list of values that this statement has.
    * Researched baseline model and decided to use the same baseline model as the one in A2.
 
 ### Eric: Primary Model
-  * Implemented three versions of BERT model
+  * Implemented three versions of BERT pre-trained model as the primary model
   * Bert base model
     * Model class: BertForSequenceClassification
     * Pre-trained model: bert-base-cased
