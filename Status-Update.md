@@ -41,7 +41,7 @@ for value in value_list:
 ```
 So the output would be a list of values that this statement has.
 
-* Finished code for processing an input statement to obtain output
+* Finished writing a base function to process an input statement to required format and obtain output
   
 ### Scott: Training loop
 
