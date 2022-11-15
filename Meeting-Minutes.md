@@ -23,7 +23,11 @@
    * First kind is to re-trained the whole thing 
    * Second way is to tell them to not change the parameters in the network or change a specific parameter of parameters (do NOT do backpropagation to the smart-trained model) 
    * Third choice is to use a lower learning rate and let it go past the MLP a little bit. 
-   * Maybe add some extra layers slowly so it will gradually shrink down. 
+   * Maybe add some extra layers slowly so it will gradually shrink down.
+4. To-Do List:
+   * Catherine: connect datasets to the baseline model and build baseline model
+   * Jesse: Build baseline model and run, obtain accuracy
+   * Scott & Eric: build primary model
 
 ## October 7th Proposal Meeting with Admin
 * Change the formatting of the reference list and tables to save more space
