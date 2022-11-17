@@ -38,7 +38,9 @@ The largest training accuracy on the overfit dataset is 87%. Is the possible rea
 ### Scott: 
 * Successfully transformed the data into format that is usable for trainer() object
 * Trained Bert Based first time using overfit dataset with deafult train_arguments 
-* Accuracy did not increase
+* Accuracy did not increase (62.9%, 61.4%, 61.4%)
+* Questions, the speed of fine tuning this model is very slow, although the overfit dataset only have 516 lines, what should I do to improve the speed?
+
 
 ## November 3rd
 ### Catherine: 
