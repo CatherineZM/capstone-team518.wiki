@@ -7,7 +7,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ### To-do list from last meeting:
 * Catherine: connect datasets to the baseline model and build baseline model
 * Jesse: Build baseline model and run, obtain accuracy
-* Scott & Eric: build primary model
+* Scott & Eric: build primary model and write training loop
 
 ### Catherine: 
 ### Catherine: 
@@ -25,7 +25,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ![UNIVERSILISM](https://user-images.githubusercontent.com/49298813/202521124-955aaa28-9156-4325-80cc-fc3f037e5d34.PNG)
 
 ### Eric: 
-* Extend the data processing steps to create dataloader from dataset.
+* Extend the data processing steps to create dataloader that can be used as input to the primary model.
 * Implement the primary model by loading the pre-trained model (GPT2, BERT) and writing the training loop, so that the model can be trained and the training curve can be plotted. ([code](https://colab.research.google.com/drive/1Ro6beOsFcTr0yTpkDkz7FafveWOI3UaB#scrollTo=upAc_EmNsVdp))
 * Do some training for GPT2ForSequenceClassification model, and got the training accuracy of 87% and the validation accuracy of 76%.
 * Questions:
