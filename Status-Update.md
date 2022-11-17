@@ -6,7 +6,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ## November 17th
 ### Eric: 
 * Extend the data processing steps to create dataloader from dataset.
-* Implement the primary model by loading the pre-trained model (GPT2, BERT) and writing the training loop and prediction function, so that the model can be trained and the training curve can be plotted.
+* Implement the primary model by loading the pre-trained model (GPT2, BERT) and writing the training loop, so that the model can be trained and the training curve can be plotted.
 * Do some training for GPT2ForSequenceClassification model, and got the training accuracy of 87% and the validation accuracy of 76%.
 
 ## November 3rd
