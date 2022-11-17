@@ -21,6 +21,10 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Questions:
 The largest training accuracy on the overfit dataset is 87%. Is the possible reason for the overfit accuracy not reaching 100% because the structure of the classifier is too simple (linear)? Can we improve the accuracy by increasing the depth of the classifier or using other structures like CNN?
 
+### Jesse:
+* Found a way to let baseline models make binary classifications
+* Configured a CNN model for NLP tasks. Not successfully trained yet.
+
 ## November 3rd
 ### Catherine: 
 * Data processing ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
