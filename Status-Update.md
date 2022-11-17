@@ -10,9 +10,19 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Scott & Eric: build primary model
 
 ### Catherine: 
-* Connected the datasets to the baseline model
+### Catherine: 
+* Connected the datasets to the baseline model ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
 * Implemented training loop for the baseline model referencing from Assignment 2, trained and plotted the training curve
-* Did some training for the baseline model and got the training accuracy of 91.27% and validation accuracy of ~80% on the achievement dataset. 
+* Did some training for the baseline model on three different values:
+ 
+  Achievement: 
+![ACHIEVEMENT](https://user-images.githubusercontent.com/49298813/202520955-2d536e59-297c-4515-ba50-62d599d36510.PNG)
+
+  POWER:
+![POWER](https://user-images.githubusercontent.com/49298813/202521021-b01ccca6-7f8e-4c76-a70b-e859f58916a8.PNG)
+
+  UNIVERSALISM:
+![UNIVERSILISM](https://user-images.githubusercontent.com/49298813/202521124-955aaa28-9156-4325-80cc-fc3f037e5d34.PNG)
 
 ### Eric: 
 * Extend the data processing steps to create dataloader from dataset.
