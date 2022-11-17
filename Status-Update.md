@@ -28,6 +28,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Extend the data processing steps to create dataloader that can be used as input to the primary model.
 * Implement the primary model by loading the pre-trained model (GPT2, BERT) and writing the training loop, so that the model can be trained and the training curve can be plotted. ([code](https://colab.research.google.com/drive/1Ro6beOsFcTr0yTpkDkz7FafveWOI3UaB#scrollTo=upAc_EmNsVdp))
 * Do some training for GPT2ForSequenceClassification model, and got the training accuracy of 87% and the validation accuracy of 76%.
+<img width="407" alt="截屏2022-11-17 上午6 47 57" src="https://user-images.githubusercontent.com/66462813/202543492-a91a83c5-d815-450e-b24e-7cef338fe9d6.png">
 * Questions:
 The highest training accuracy on the overfit dataset is 87%. Is the possible reason for the overfit accuracy not reaching 100% because the structure of the classifier is too simple (linear)? Can we improve the accuracy by increasing the depth of the classifier or using other structures like CNN?
 
