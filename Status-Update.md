@@ -4,7 +4,11 @@
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
 ## November 17th
-### Eric: Primary model 
+### Eric: 
+* Extend the data processing steps to create dataloader from dataset.
+* Implement the primary model by loading the pre-trained model (GPT2, BERT) and writing the training loop and prediction function, so that the model can be trained and the training curve can be plotted.
+* Do some training for GPT2ForSequenceClassification model, and got the training accuracy of 87% and the validation accuracy of 76%.
+
 ## November 3rd
 ### Catherine: 
 * Data processing ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
