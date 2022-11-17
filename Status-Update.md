@@ -35,6 +35,11 @@ The largest training accuracy on the overfit dataset is 87%. Is the possible rea
 * Found a way to let baseline models make binary classifications
 * Configured a CNN model for NLP tasks. Not successfully trained yet.
 
+### Scott: 
+* Successfully transformed the data into format that is usable for trainer() object
+* Trained Bert Based first time using overfit dataset with deafult train_arguments 
+* Accuracy did not increase
+
 ## November 3rd
 ### Catherine: 
 * Data processing ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
