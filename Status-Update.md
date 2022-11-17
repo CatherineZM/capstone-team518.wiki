@@ -3,6 +3,8 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+## November 17th
+### Eric: Primary model 
 ## November 3rd
 ### Catherine: 
 * Data processing ([code](https://colab.research.google.com/drive/1nZnCdgvBUm9pSAHTMMAhqXrnVV2_sw-s?usp=sharing))
