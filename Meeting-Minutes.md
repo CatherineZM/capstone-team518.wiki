@@ -1,3 +1,5 @@
+## December 1st
+
 ## November 17th
 
 ### Status Update:
@@ -25,9 +27,10 @@ Combined all the datasets and trained them all together.
 
 4. For BERT: Look into the trainer class and see if there is anything not needed. A possible reason for it to run really slow is that it’s running something else that we don’t need. 
 
-#### For proposal: Write things that make sense and guide what to do next
+#### For proposal: 
+Write things that make sense and guide what to do next
 
-**Note:** 
+**Note:**
 For the decimal, do 2 decimal points. Because it’s wasting time&visual cognitive effort.
 
 Each person should be assigned different tasks. The overlapping task is kinda redundant.
