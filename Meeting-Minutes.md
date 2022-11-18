@@ -14,25 +14,25 @@
 Note: The purpose of the baseline model is to provide the base accuracy for the primary model.
 
 #### Primary model:
-Don’t put all the data together. Do not average the loop 
+Combined all the datasets and trained them all together.
 
-Combined all the datasets and trained them all together. 
+1. How to verify if the model works?
+- Print out the datasets to double-check the data and also compare with the baseline model accuracy.
 
-How to verify if the model works? Print out the datasets to double check the data and also compare with the baseline model accuracy. 
+2. Try a different split for the datasets and find out why the accuracy looks like what it looks like.
 
-Try a different split for the datasets and find out why the accuracy looks like what it looks like. 
+3. For both BERT and GPT2: Look into whether big models can have to overfit to go up to 100%.
 
-Look into whether for big models can have overfit to go up to 100%
+4. For BERT: Look into the trainer class and see if there is anything not needed. A possible reason for it to run really slow is that it’s running something else that we don’t need. 
 
-Look into trainer class and see if there is anything not needed. Possible reason for it to run really slow is that it’s running something else that we don’t needed 
+#### For proposal: Write things that make sense and guide what to do next
 
-Write things that makes sense and guide what to do next
+**Note:** 
+For the decimal, do 2 decimal points. Because it’s wasting time&visual cognitive effort.
 
-Send link for the M1 GPU code modification 
+Each person should be assigned different tasks. The overlapping task is kinda redundant.
 
-Each person should be assigned with different tasks. Overlapping task is kinda redundant. 
-
-For the decimal, do 2 decimal points . Because it’s wasting time&visual cognitive effort. 
+Side note: Send the link for the M1 GPU code modification. 
 
 ## October 20th
 1. Status Update:
