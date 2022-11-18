@@ -1,6 +1,17 @@
-## December 1st
-
 ## November 17th
+
+### To-do List:
+
+#### For product: 
+* Jesse: Improve the baseline model
+* Catherine: Modify data processing and train baseline model
+* Eric&Scott: Compare BERT and GPT2, and find the more optimal solution. Use the more optimal solution as our primary model. Divide work after the decision.
+
+#### For Implementation plan: 
+* Catherine: Executive Summary, Project Management, Risk Assessment
+* Jesse: Project Status and Report and Change, Possible Solutions and Design Alternatives
+* Scott: Technical Design and Implementation
+* Eric: Design Specification
 
 ### Status Update:
    
