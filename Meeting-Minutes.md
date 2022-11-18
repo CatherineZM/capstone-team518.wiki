@@ -1,3 +1,39 @@
+## November 17th
+
+### Status Update:
+   
+#### Baseline model: 
+4 conv1d layers + 4 max pool layers then connect all of them to a fully connected layer
+- Suggestion on the model itself: Add more kernels to look for different things
+
+1. Why use binary instead of multi-class?
+- if a user wants to add more values / different sets of values they can just train
+
+2. Training result: For Achievement and Universalism: it’s overfitting and we should do early-stopping 
+
+Note: The purpose of the baseline model is to provide the base accuracy for the primary model.
+
+#### Primary model:
+Don’t put all the data together. Do not average the loop 
+
+Combined all the datasets and trained them all together. 
+
+How to verify if the model works? Print out the datasets to double check the data and also compare with the baseline model accuracy. 
+
+Try a different split for the datasets and find out why the accuracy looks like what it looks like. 
+
+Look into whether for big models can have overfit to go up to 100%
+
+Look into trainer class and see if there is anything not needed. Possible reason for it to run really slow is that it’s running something else that we don’t needed 
+
+Write things that makes sense and guide what to do next
+
+Send link for the M1 GPU code modification 
+
+Each person should be assigned with different tasks. Overlapping task is kinda redundant. 
+
+For the decimal, do 2 decimal points . Because it’s wasting time&visual cognitive effort. 
+
 ## October 20th
 1. Status Update:
    1. Scott: 
