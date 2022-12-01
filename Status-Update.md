@@ -11,8 +11,10 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Train the ten models on the overfit dataset and all ten models can reach a 100% training accuracy.
 * Train the ten primary model based on the hyperparameters epoch = 10, batch size = 32, learning rate = 0.001, Adam optimizer, and BCEWithLogitsLoss loss function, and got the following results: 
 <img width="417" alt="截屏2022-12-01 上午8 28 13" src="https://user-images.githubusercontent.com/66462813/205064897-562ef645-893d-43d2-9ff6-7b49609e5368.png">
+
 * Developed a simple GUI app for the model for the Demo meeting.
 <img width="697" alt="截屏2022-11-29 上午12 23 10" src="https://user-images.githubusercontent.com/66462813/205064982-4c1a6ac5-3e0a-4600-85d2-1b95d0f10546.png">
+
 
 ## November 17th
 ### To-do list from last meeting:
