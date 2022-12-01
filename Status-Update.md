@@ -9,7 +9,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Scott: Modifies the single model to a 10 models network and run overfitting dataset on the network. 
 * Jesse: Improve the baseline model
 * Catherine: Modify data processing and train baseline model
-###Catherine & Jesse:
+### Catherine & Jesse:
 * Modified data processing and trained baseline model.
 * Improved the CNN baseline model to contain 4 conv layers.
 
