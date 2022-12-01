@@ -11,7 +11,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Catherine: Modify data processing and train baseline model
 ### Catherine & Jesse:
 * Modified data processing and trained baseline model.
-* Improved the CNN baseline model to contain 4 conv layers.
+* Improved the CNN baseline model with more layering.
 
 ### Eric: 
 * Trained the ten models on the overfit dataset and all ten models can reach 100% training accuracy.
