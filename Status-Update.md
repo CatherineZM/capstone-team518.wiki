@@ -5,7 +5,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ***
 ## December 1st
 ### To-do list from the last meeting:
-* Eric: Build ten binary classification primary models for ten values, and do some training on these models.
+* Eric: Build ten primary models for ten values, and do some training on these models.
 
 ### Eric: 
 * Trained the ten models on the overfit dataset and all ten models can reach 100% training accuracy.
