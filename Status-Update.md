@@ -7,6 +7,12 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ### To-do list from the last meeting:
 * Eric: Build ten primary models for ten values, and do some training on these models.
 * Scott: Modifies the single model to a 10 models network and run overfitting dataset on the network. 
+* Jesse: Improve the baseline model
+* Catherine: Modify data processing and train baseline model
+###Catherine & Jesse:
+* Modified data processing and trained baseline model.
+* Improved the CNN baseline model to contain 4 conv layers.
+
 ### Eric: 
 * Trained the ten models on the overfit dataset and all ten models can reach 100% training accuracy.
 * Trained the ten primary models based on the hyperparameters epoch = 10, batch size = 32, learning rate = 0.001, Adam optimizer, and BCEWithLogitsLoss loss function, and got the following results: 
