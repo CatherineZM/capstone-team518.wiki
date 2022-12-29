@@ -16,7 +16,7 @@ The output should be put through a sigmoid and the sigmoid will force the result
 
 #### Primary:
 
-Decided on the GPT2_for sequence classification -> what size of GPT2? -> the larger the model is, the less training we need to do on the model
+Decided on the GPT2 for sequence classification -> what size of GPT2? -> the larger the model is, the less training we need to do on the model
 
 #### What tricks we can do to make the accuracy better? 
 - High training acc, low Val acc -> overfitting -> solution: early stopping (detection: the train acc and val acc started to diverse) 
