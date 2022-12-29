@@ -1,3 +1,37 @@
+## December 1st
+
+### To-Do List:
+
+#### For Implementation plan: 
+* Catherine: Executive Summary, Project Management, Risk Assessment
+* Jesse: Project Status and Report and Change, Possible Solutions and Design Alternatives
+* Scott: Technical Design and Implementation
+* Eric: Design Specification
+
+### Meeting Content:
+
+#### Baseline: 
+
+The output should be put through a sigmoid and the sigmoid will force the result to be between 0-1 (not using it to be the activation function)
+
+#### Primary:
+
+Decided on the GPT2_for sequence classification -> what size of GPT2? -> the larger the model is, the less training we need to do on the model
+
+#### What tricks we can do to make the accuracy better? 
+- High training acc, low Val acc -> overfitting -> solution: early stopping (detection: the train acc and val acc started to diverse) 
+- Tune the hyperparameters i.e: change the size of the head -> we should automate a loop to do the hyperparameter tuning
+- Maybe try different sizes of GPT2
+
+#### Demo
+- Improve the demo interface -> have user feedback (do you agree with the result) -> “faking a chatbot” 
+- Add a list of questions related to each question i.e: “If you saw a hurt animal, what would do you do?” 
+
+**Note**: Overfit set can be picked from the train Val and test set. So it does not need to be splitting or new data.
+**Other Note**:
+- Tip for MacOS user: Ctrl+` -> loop through the windows 
+- Tip to be more efficient: Book _7 habits for highly effective people_ 
+
 ## November 17th
 
 ### To-do List:
