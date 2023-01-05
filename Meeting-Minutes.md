@@ -28,6 +28,7 @@ Decided on the GPT2 for sequence classification -> what size of GPT2? -> the lar
 - Add a list of questions related to each question i.e: “If you saw a hurt animal, what would do you do?” 
 
 **Note**: Overfit set can be picked from the train Val and test set. So it does not need to be splitting or new data.
+
 **Other Note**:
 - Tip for MacOS user: Ctrl+` -> loop through the windows 
 - Tip to be more efficient: Book _7 habits for highly effective people_ 
