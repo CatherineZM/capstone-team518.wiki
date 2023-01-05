@@ -2,6 +2,11 @@
 
 ### To-Do List:
 
+#### For product: 
+* Jesse: Improve the baseline model
+* Catherine: Data augmentation and build prototype by Gradio
+* Eric&Scott: Improve the primary model
+
 #### For Implementation plan: 
 * Catherine: Executive Summary, Project Management, Risk Assessment
 * Jesse: Project Status and Report and Change, Possible Solutions and Design Alternatives
