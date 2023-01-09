@@ -65,6 +65,8 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ### Eric:
 * Trained the ten primary models on the new balanced dataset, and got a relatively low validation accuracy (between 60% and 70%)
+<img width="417" alt="截屏2023-01-09 上午11 32 15" src="https://user-images.githubusercontent.com/66462813/211358933-ba8b0143-88c7-4bbc-b18c-184345acf4cb.png">
+
 * Wrote a function that can tune a list of hyperparameters (batch size, learning rate, num epochs) automatically and train the model.
 
 ## December 1st
