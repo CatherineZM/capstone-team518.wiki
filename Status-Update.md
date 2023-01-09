@@ -29,6 +29,15 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 #### 2. Substitution:
 
+* Used API [nlpaug](https://github.com/makcedward/nlpaug) to substitute words in statements.
+  * Used RoBERTa as the base to substitute.
+  * Example:
+    | Original Sentence | The evening was a success and they all loved her cooking! |
+    | ----------------- | --------------------------------------------------------------------------- |
+    | Substitute result 1 | The Chef A full success and guests all loved her cooking! |
+    | Substitute result 2 | The meal was a go – they all liked her cooking! |
+    | Substitute result 3 | The evening was a success - they all admired her company! |
+
 ## December 1st
 ### To-do list from the last meeting:
 * Eric: Build ten primary models for ten values, and do some training on these models.
