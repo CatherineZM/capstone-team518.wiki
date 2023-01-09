@@ -38,6 +38,10 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     | Substitute result 2 | The meal was a go – they all liked her cooking! |
     | Substitute result 3 | The evening was a success - they all admired her company! |
 
+### Eric:
+* Trained the ten primary models on the new balanced dataset, and got a relatively low validation accuracy (between 60% and 70%)
+* Wrote a function that can tune a list of hyperparameters (batch size, learning rate, num epochs) automatically and train the model.
+
 ## December 1st
 ### To-do list from the last meeting:
 * Eric: Build ten primary models for ten values, and do some training on these models.
