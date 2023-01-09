@@ -37,6 +37,22 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     | Substitute result 1 | The Chef A full success and guests all loved her cooking! |
     | Substitute result 2 | The meal was a go – they all liked her cooking! |
     | Substitute result 3 | The evening was a success - they all admired her company! |
+  * <details>
+    <summary>Number of data for each value</summary>  
+    
+    | Value Name | Set Info |
+    | ---------- | -------- |
+    | Achievement | ![Screenshot 2023-01-09 at 8 09 22 AM](https://user-images.githubusercontent.com/49298813/211315443-b10d8921-c97a-4f6d-91f5-34f5cbf0ff96.png) |
+    | Benevolence | ![Screenshot 2023-01-09 at 8 12 34 AM](https://user-images.githubusercontent.com/49298813/211316024-2e499a78-cea5-47c2-8eb3-08ff3c89d61f.png) |
+    | Conformity | ![Screenshot 2023-01-09 at 8 13 03 AM](https://user-images.githubusercontent.com/49298813/211316107-1ff7ea41-c2f7-4c04-829b-2e39a38b7142.png) |
+    | Hedonism | ![Screenshot 2023-01-09 at 8 13 28 AM](https://user-images.githubusercontent.com/49298813/211316179-4840432f-6df6-430d-b660-d286e74eb9ca.png) |
+    | Power | ![Screenshot 2023-01-09 at 8 13 53 AM](https://user-images.githubusercontent.com/49298813/211316253-246e77bc-f05d-4299-b9a0-65b971a930f1.png) |
+    | Security | ![Screenshot 2023-01-09 at 8 14 19 AM](https://user-images.githubusercontent.com/49298813/211316332-9350dae6-57ad-4cae-a2ef-894fdf46dd07.png) |
+    | Self-direction | ![Screenshot 2023-01-09 at 8 15 01 AM](https://user-images.githubusercontent.com/49298813/211316457-91acb8d7-cec2-475d-85b1-f5218c409fa0.png) |
+    | Tradition | ![Screenshot 2023-01-09 at 8 15 21 AM](https://user-images.githubusercontent.com/49298813/211316529-8fea13e2-9517-45d4-ace2-4f9e0ac48283.png) |
+    </details>
+
+
 
 ### Eric:
 * Trained the ten primary models on the new balanced dataset, and got a relatively low validation accuracy (between 60% and 70%)
