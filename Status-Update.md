@@ -33,10 +33,11 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * Used RoBERTa as the base to substitute.
   * Example:
     | Original Sentence | The evening was a success and they all loved her cooking! |
-    | ----------------- | --------------------------------------------------------------------------- |
+    | ----------------- | --------------------------------------------------------- |
     | Substitute result 1 | The Chef A full success and guests all loved her cooking! |
     | Substitute result 2 | The meal was a go – they all liked her cooking! |
     | Substitute result 3 | The evening was a success - they all admired her company! |
+  * Only have stats of 8 values below. Made a mistake in code that it was not saved to file before the session timed out. Currently re-running it. 
   * <details>
     <summary>Number of data for each value</summary>  
     
