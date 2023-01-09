@@ -53,6 +53,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     | Tradition | ![Screenshot 2023-01-09 at 8 15 21 AM](https://user-images.githubusercontent.com/49298813/211316529-8fea13e2-9517-45d4-ace2-4f9e0ac48283.png) |
     </details>
 
+#### Gradio Interface
+* [Input & output box](https://ceb39e3a-e00b-4443.gradio.live/)
+* [Chatbot](https://6e5e7af3-0671-4744.gradio.live/)
 
 
 ### Eric:
