@@ -54,9 +54,13 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     </details>
 
 #### Gradio Interface
-* [Input & output box](https://ceb39e3a-e00b-4443.gradio.live/)
-* [Chatbot](https://6e5e7af3-0671-4744.gradio.live/)
-
+* Only the input&output box has the link because in one notebook there can be only 1 interface using the model.
+* [Input & output box](https://8e5df0a7-8b52-45e0.gradio.live/)
+  * Input length needs to be over 3 words
+  ![Screenshot 2023-01-09 at 8 57 31 AM](https://user-images.githubusercontent.com/49298813/211324765-bb33cbb9-0ae3-482c-8c3a-f361537a7734.png)
+* Chatbot
+  * Input `hi` or `again` will response a new question
+  ![Screenshot 2023-01-09 at 8 55 14 AM](https://user-images.githubusercontent.com/49298813/211324355-479f4f31-c689-42d6-a691-3706feeae95d.png)
 
 ### Eric:
 * Trained the ten primary models on the new balanced dataset, and got a relatively low validation accuracy (between 60% and 70%)
