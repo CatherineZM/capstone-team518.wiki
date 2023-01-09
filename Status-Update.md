@@ -53,7 +53,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
     | Tradition | ![Screenshot 2023-01-09 at 8 15 21 AM](https://user-images.githubusercontent.com/49298813/211316529-8fea13e2-9517-45d4-ace2-4f9e0ac48283.png) |
     </details>
 
-### Jesse
+### Jesse & Catherine
 #### Gradio Interface
 * Only the input&output box has the link because in one notebook there can be only 1 interface using the model.
 * [Input & output box](https://8e5df0a7-8b52-45e0.gradio.live/)
