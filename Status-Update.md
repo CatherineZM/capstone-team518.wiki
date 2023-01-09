@@ -3,6 +3,32 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+## January 9th
+### To-Do List from the last meeting:
+* Jesse: Improve the baseline model
+* Catherine: Data augmentation and build prototype by Gradio
+* Eric&Scott: Improve the primary model
+
+### Catherine:
+#### Data Augmentation:
+#### 1. Under Sample:
+* Randomly removed statements without value so that the number of statements with value and without value are equal.
+* <details>
+  <summary>Number of data for each value</summary>
+
+  ![Screenshot 2023-01-08 at 7 47 07 PM](https://user-images.githubusercontent.com/49298813/211227140-d828e5ea-4aa0-4dfd-a851-f9a6ed9889cd.png)
+  ![Screenshot 2023-01-08 at 7 47 20 PM](https://user-images.githubusercontent.com/49298813/211227152-fc76bd1f-0bd2-4618-82bd-f8234fb146d0.png)
+  ![Screenshot 2023-01-08 at 7 47 33 PM](https://user-images.githubusercontent.com/49298813/211227154-82818f24-a13f-42e6-b630-1362b0b882f7.png)
+  ![Screenshot 2023-01-08 at 7 47 43 PM](https://user-images.githubusercontent.com/49298813/211227162-6a94f043-cf70-46bc-9494-f664aedb8e07.png)
+  ![Screenshot 2023-01-08 at 7 47 52 PM](https://user-images.githubusercontent.com/49298813/211227172-701f1b22-d47b-4e3f-9a77-a5b33df6716a.png)
+</details>
+
+* Total number of data:
+
+![Screenshot 2023-01-08 at 7 48 29 PM](https://user-images.githubusercontent.com/49298813/211227194-50cb0df8-6537-46c0-b1e8-96cd410c9985.png)
+
+#### 2. Substitution:
+
 ## December 1st
 ### To-do list from the last meeting:
 * Eric: Build ten primary models for ten values, and do some training on these models.
