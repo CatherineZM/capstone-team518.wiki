@@ -69,6 +69,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 * Wrote a function that can tune a list of hyperparameters (batch size, learning rate, num epochs) automatically and train the model.
 
+### Scott:
+* Researched into Bayesian Optimization for automated hyperparameter tuning 
+
 ## December 1st
 ### To-do list from the last meeting:
 * Eric: Build ten primary models for ten values, and do some training on these models.
@@ -84,8 +87,6 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Trained the ten primary models based on the hyperparameters epoch = 10, batch size = 32, learning rate = 0.001, Adam optimizer, and BCEWithLogitsLoss loss function, and got the following results: 
 <img width="417" alt="截屏2022-12-01 上午8 28 13" src="https://user-images.githubusercontent.com/66462813/205064897-562ef645-893d-43d2-9ff6-7b49609e5368.png">
 
-### Scott:
-* Researched into Bayesian Optimization for automated hyperparameter tuning 
 
 * Wrote an inference function to make final predictions for the input statement.
 * Developed a simple GUI app for the model for the Demo meeting. Users can input a statement in the entry box and press the button “Extract values”, and then the values contained in the statement will show. 
