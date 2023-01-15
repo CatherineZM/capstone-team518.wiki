@@ -18,6 +18,13 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 | glove - word embeddings | I've much blocked anyone that social media <br/> I've never blocked anyone on life audience <br/> I've much blocked anyone on government media |
 | PPDB - synonym | I've never refused anyone on social welfare media <br/> I've never blocked data on socio economic media <br/> I've never blocked anyone programmes sociological media |
 
+* Back Translation Results:
+| Language | Orignal Sentence | Back Translation Results |
+| French | I was scared of admitting my mistakes from the past but I decided to face them. | I was afraid to admit my mistakes of the past, but I decided to face them. | 
+| Chinese | I was scared of admitting my mistakes from the past but I decided to face them. | I'm afraid to admit my past mistakes, but I've decided to face them. | 
+| Chinese | I want to spend time with my family as much as possible. | I want to be with my family as much as possible. |
+| Chinese | I've never blocked anyone on social media. | I've never blocked anyone in social media. |
+
 ## January 9th
 ### To-Do List from the last meeting:
 * Jesse: Improve the baseline model
