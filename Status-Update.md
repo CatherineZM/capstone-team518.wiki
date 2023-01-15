@@ -19,6 +19,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 | PPDB - synonym | I've never refused anyone on social welfare media <br/> I've never blocked data on socio economic media <br/> I've never blocked anyone programmes sociological media |
 
 * Back Translation Results:
+
 | Language | Orignal Sentence | Back Translation Results |
 | French | I was scared of admitting my mistakes from the past but I decided to face them. | I was afraid to admit my mistakes of the past, but I decided to face them. | 
 | Chinese | I was scared of admitting my mistakes from the past but I decided to face them. | I'm afraid to admit my past mistakes, but I've decided to face them. | 
