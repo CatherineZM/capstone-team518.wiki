@@ -33,12 +33,11 @@ Trained CNN models using augmented data. Huge progress has been made:
 
 <img width="468" alt="Screenshot 2023-01-17 at 1 57 22 PM" src="https://user-images.githubusercontent.com/59927679/212987254-f69aeb06-afdb-492b-af46-44c4bb51c4b4.png">
 
-* All models have **test accuracies** > 80%:
-
+* All models have **test accuracies** > 80%
 
 ![17981673981101_ pic](https://user-images.githubusercontent.com/59927679/212987593-a1618e2e-18a2-4fed-a583-5f776ebea082.jpg)
 
-* Models are working correctly with a wide range of inputs:
+* Models are working correctly with a wide range of inputs (numbers shown are probabilities outputted by each model):
 
 ![18021673981209_ pic](https://user-images.githubusercontent.com/59927679/212987826-68a7e8da-352f-4ff6-af35-fe371224b16c.jpg)
 
