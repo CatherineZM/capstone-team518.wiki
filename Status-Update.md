@@ -38,6 +38,15 @@ Trained CNN models using augmented data. Huge progress has been made:
 
 ![17981673981101_ pic](https://user-images.githubusercontent.com/59927679/212987593-a1618e2e-18a2-4fed-a583-5f776ebea082.jpg)
 
+* Models are working correctly with a wide range of inputs:
+
+![18021673981209_ pic](https://user-images.githubusercontent.com/59927679/212987826-68a7e8da-352f-4ff6-af35-fe371224b16c.jpg)
+
+![18041673981241_ pic](https://user-images.githubusercontent.com/59927679/212987842-714f771e-c31f-4111-882c-5fd7497551e8.jpg)
+
+![18051673981481_ pic](https://user-images.githubusercontent.com/59927679/212987897-d716b66a-6b88-4f02-b31b-94bef1b63b09.jpg)
+
+![18061673981624_ pic](https://user-images.githubusercontent.com/59927679/212987924-bab567f3-64ac-463b-9194-2245e6a623d0.jpg)
 
 ## January 9th
 ### To-Do List from the last meeting:
