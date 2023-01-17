@@ -28,7 +28,17 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 | Chinese | I've never blocked anyone on social media. | I've never blocked anyone in social media. |
 
 ### Jesse:
-* Trained CNN models using augmented data. 
+Trained CNN models using augmented data. Huge progress has been made:
+* All models now have normal learning curves (they all look like this):
+
+<img width="468" alt="Screenshot 2023-01-17 at 1 57 22 PM" src="https://user-images.githubusercontent.com/59927679/212987254-f69aeb06-afdb-492b-af46-44c4bb51c4b4.png">
+
+* All models have **test accuracies** > 80%:
+
+
+![17981673981101_ pic](https://user-images.githubusercontent.com/59927679/212987593-a1618e2e-18a2-4fed-a583-5f776ebea082.jpg)
+
+
 ## January 9th
 ### To-Do List from the last meeting:
 * Jesse: Improve the baseline model
