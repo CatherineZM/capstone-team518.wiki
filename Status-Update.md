@@ -29,7 +29,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ### Jesse:
 Trained CNN models using augmented data. Huge progress has been made:
-* All models now have normal learning curves (they all look like this):
+* All models now have normal learning curves:
 
 <img width="468" alt="Screenshot 2023-01-17 at 1 57 22 PM" src="https://user-images.githubusercontent.com/59927679/212987254-f69aeb06-afdb-492b-af46-44c4bb51c4b4.png">
 
