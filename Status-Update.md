@@ -27,6 +27,13 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 | Chinese | I want to spend time with my family as much as possible. | I want to be with my family as much as possible. |
 | Chinese | I've never blocked anyone on social media. | I've never blocked anyone in social media. |
 
+* Back Translation Dataset:
+
+  <details>
+    <summary>Number of data for each value</summary>
+      
+  </details>
+
 ### Jesse:
 Trained CNN models using augmented data. Huge progress has been made:
 * All models now have normal learning curves:
