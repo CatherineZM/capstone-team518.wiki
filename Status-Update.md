@@ -29,9 +29,18 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 * Back Translation Dataset:
 
+  ![Screenshot 2023-01-18 at 2 28 15 PM](https://user-images.githubusercontent.com/49298813/213276095-fa392238-26d8-42a2-ad92-d9ecde2547bf.png)
+
   <details>
     <summary>Number of data for each value</summary>
-      
+
+    ![Screenshot 2023-01-18 at 2 20 08 PM](https://user-images.githubusercontent.com/49298813/213274537-a295deaf-e565-42ee-8287-8ecf196bdf4a.png)
+
+    ![Screenshot 2023-01-18 at 2 20 17 PM](https://user-images.githubusercontent.com/49298813/213274576-a0edfa43-e27e-4a3a-bc99-feed978f268d.png)
+
+    ![Screenshot 2023-01-18 at 2 20 26 PM](https://user-images.githubusercontent.com/49298813/213274601-e69f770b-9cf4-49f1-9341-4fea616f1e69.png)
+
+    ![Screenshot 2023-01-18 at 2 20 34 PM](https://user-images.githubusercontent.com/49298813/213274616-98d12d76-eecf-4160-84bd-dde06a79064c.png)
   </details>
 
 ### Jesse:
