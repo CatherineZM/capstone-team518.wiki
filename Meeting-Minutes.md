@@ -1,3 +1,38 @@
+## January 9th
+
+### To-Do List for Next Meeting:
+
+#### For product:
+* Catherine: Improve augmentation and Gradio interface
+* Jesse: Tune the baseline model
+* Eric: Tune the GPT2 model
+* Scott: Try BERT model and obtain accuracy to compare with GPT2 model
+
+#### For upcoming document (Testing plan):
+* Catherine: Requirement 1.1&3.4 + Executive Summary
+* Jesse: Requirement 3.1-3.3
+* Eric: Requirement 1.2-1.4
+* Scott: Requirement 2.1-2.3
+
+### Meeting Content:
+
+### How to decide the accuracy goal: 
+* Decide the accuracy <- context <-- the affect of false negative and false positive? It's more tolerable than cancer detection -> False positive for us is better than false negative as we do not want the therapist to miss an opportunity to dig in
+* False positive and false negative can be traded with each other with little influence on accuracy
+
+#### To check why accuracy is not improving / manual input has incorrect output:
+* Look at the incorrect output from dataset provided (i.e. when training) and see if there is anything wrong (maybe the labels are wrong in dataset)
+* Double check the mechanics of the model (check if it's code problem)
+
+#### Primary model:
+* Check BERT and see if it works better because the mechanics of BERT is better than GPT2
+* Maybe try GPT3 as well
+* Find out the size of GPT2 that we are using and how much data it is trained on
+
+#### User interface:
+* Add a response from the chatbot asking user to verify the output, see if they agree with it.
+* Add explanation of values too
+
 ## December 1st
 
 ### To-Do List:
