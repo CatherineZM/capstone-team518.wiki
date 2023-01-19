@@ -39,14 +39,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
   <details>
     <summary>Number of data for each value</summary>
-
-    ![Screenshot 2023-01-18 at 2 20 08 PM](https://user-images.githubusercontent.com/49298813/213274537-a295deaf-e565-42ee-8287-8ecf196bdf4a.png)
-
-    ![Screenshot 2023-01-18 at 2 20 17 PM](https://user-images.githubusercontent.com/49298813/213274576-a0edfa43-e27e-4a3a-bc99-feed978f268d.png)
-
-    ![Screenshot 2023-01-18 at 2 20 26 PM](https://user-images.githubusercontent.com/49298813/213274601-e69f770b-9cf4-49f1-9341-4fea616f1e69.png)
-
-    ![Screenshot 2023-01-18 at 2 20 34 PM](https://user-images.githubusercontent.com/49298813/213274616-98d12d76-eecf-4160-84bd-dde06a79064c.png)
+     <img src="https://user-images.githubusercontent.com/49298813/213512982-20ba7150-d775-429c-a6a1-e965011bb96a.png"/>
   </details>
 
 ### Jesse:
@@ -57,17 +50,18 @@ Trained CNN models using augmented data. Huge progress has been made:
 
 * All models have **test accuracies** > 80%
 
-![17981673981101_ pic](https://user-images.githubusercontent.com/59927679/212987593-a1618e2e-18a2-4fed-a583-5f776ebea082.jpg)
+  <img src="https://user-images.githubusercontent.com/59927679/212987593-a1618e2e-18a2-4fed-a583-5f776ebea082.jpg" width="600" />
 
 * Models are working correctly with a wide range of inputs (numbers shown are probabilities outputted by each model):
 
-![21673982703_ pic](https://user-images.githubusercontent.com/59927679/212990123-1d2f7ec4-e177-421c-9016-38128236804d.jpg)
-
-![18041673981241_ pic](https://user-images.githubusercontent.com/59927679/212987842-714f771e-c31f-4111-882c-5fd7497551e8.jpg)
-
-![18051673981481_ pic](https://user-images.githubusercontent.com/59927679/212987897-d716b66a-6b88-4f02-b31b-94bef1b63b09.jpg)
-
-![18061673981624_ pic](https://user-images.githubusercontent.com/59927679/212987924-bab567f3-64ac-463b-9194-2245e6a623d0.jpg)
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/59927679/212990123-1d2f7ec4-e177-421c-9016-38128236804d.jpg" width="500" />
+  <img src="https://user-images.githubusercontent.com/59927679/212987842-714f771e-c31f-4111-882c-5fd7497551e8.jpg" width="500" /> 
+</p>
+<p float="left">
+  <img src="https://user-images.githubusercontent.com/59927679/212987897-d716b66a-6b88-4f02-b31b-94bef1b63b09.jpg" width="500" />
+  <img src="https://user-images.githubusercontent.com/59927679/212987924-bab567f3-64ac-463b-9194-2245e6a623d0.jpg" width="500" /> 
+</p>
 
 ## January 9th
 ### To-Do List from the last meeting:
