@@ -42,6 +42,22 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
      <img src="https://user-images.githubusercontent.com/49298813/213512982-20ba7150-d775-429c-a6a1-e965011bb96a.png"/>
   </details>
 
+* Since the dataset is still rather imbalanced, did some manual adjustments on some of the datasets:
+  * Generated more Power and Self-direction statements without value by back translation
+  * Generated more Conformity, Hedonism and Tradition with value by back translation
+* After all the back translation process, did under sampling on the back translation datasets to achieve perfect balance:
+
+   ![Screenshot 2023-01-20 at 1 13 12 AM](https://user-images.githubusercontent.com/49298813/213630571-ab5fab0a-80e5-4806-9b71-7b9943d948c8.png)
+
+
+  <details>
+    <summary>Number of data for each value</summary>
+     <p float="left">
+     <img src="https://user-images.githubusercontent.com/49298813/213630368-898b8ab3-4926-4b9c-8220-d525102eac40.png"/>
+     <img src="https://user-images.githubusercontent.com/49298813/213630377-48075b93-a6a4-49f4-ad6d-c65e4144397d.png"/>
+     </p>
+  </details>
+
 ### Jesse:
 Trained CNN models using augmented data. Huge progress has been made:
 * All models now have normal learning curves:
