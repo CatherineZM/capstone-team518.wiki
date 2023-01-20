@@ -16,13 +16,11 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 | Original Sentence | I've never blocked anyone on social media |
 | ----------------- | ----------------------------------------- |
-| BERT | that've never hit anyone on social media <br/> to've never described anyone on social media <br/> guys've never blocked anyone on social youtube |
-| DistilBert | i'tre never blocked off on social media <br/> i've never made anyone utilizing social media <br/> humans've never met anyone on social media |
 | roBertA | I've never killed anyone aka social media <br/> I've never blocked anyone on my apps <br/> I've never blocked critics on public media |
 | wordNet - synonym | One've never blocked anyone on societal media <br/> I've never blockade anyone on social media <br/> I've never block anyone on social media |
+| The Paraphrase Database (PPDB) - synonym | I've never refused anyone on social welfare media <br/> I've never blocked data on socio economic media <br/> I've never blocked anyone programmes sociological media |
 | word2vec - word embeddings | Maybe've never flaming_palm_trees anyone on social reporters <br/> I've never thwarted someone on Neer_Korn media <br/> I't nobody blocked anyone on SEO_SEM_PPC media | 
 | glove - word embeddings | I've much blocked anyone that social media <br/> I've never blocked anyone on life audience <br/> I've much blocked anyone on government media |
-| PPDB - synonym | I've never refused anyone on social welfare media <br/> I've never blocked data on socio economic media <br/> I've never blocked anyone programmes sociological media |
 
 * Back Translation Results:
 
