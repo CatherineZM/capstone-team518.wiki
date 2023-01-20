@@ -45,15 +45,14 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * Generated more Power and Self-direction statements without value by back translation
   * Generated more Conformity, Hedonism and Tradition with value by back translation
 * After all the back translation process, did under sampling on the back translation datasets to achieve perfect balance:
-
-   ![Screenshot 2023-01-20 at 1 13 12 AM](https://user-images.githubusercontent.com/49298813/213630571-ab5fab0a-80e5-4806-9b71-7b9943d948c8.png)
+  
+  ![Screenshot 2023-01-20 at 1 35 13 AM](https://user-images.githubusercontent.com/49298813/213632680-98c2d5b0-400b-43fc-a483-da24c5427bd2.png)
 
   <details>
     <summary>Number of data for each value</summary>
-     <p float="left">
-     <img src="https://user-images.githubusercontent.com/49298813/213630368-898b8ab3-4926-4b9c-8220-d525102eac40.png"/>
-     <img src="https://user-images.githubusercontent.com/49298813/213630377-48075b93-a6a4-49f4-ad6d-c65e4144397d.png"/>
-     </p>
+     
+    ![Screenshot 2023-01-20 at 1 34 00 AM](https://user-images.githubusercontent.com/49298813/213632550-b12ae86f-46ee-4755-9841-a7b28117dfc7.png)
+
   </details>
 
 ### Jesse:
