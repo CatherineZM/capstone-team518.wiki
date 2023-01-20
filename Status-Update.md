@@ -12,16 +12,17 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ### Catherine:
 #### Data Augmentation:
-* Different methods of augmentation result:
+* Different methods of substitution / contextual re-writing augmentation result:
 
 | Original Sentence | I've never blocked anyone on social media |
 | ----------------- | ----------------------------------------- |
-| roBertA | I've never killed anyone aka social media <br/> I've never blocked anyone on my apps <br/> I've never blocked critics on public media |
+| roBertA - contextual | I've never killed anyone aka social media <br/> I've never blocked anyone on my apps <br/> I've never blocked critics on public media |
 | wordNet - synonym | One've never blocked anyone on societal media <br/> I've never blockade anyone on social media <br/> I've never block anyone on social media |
 | The Paraphrase Database (PPDB) - synonym | I've never refused anyone on social welfare media <br/> I've never blocked data on socio economic media <br/> I've never blocked anyone programmes sociological media |
 | word2vec - word embeddings | Maybe've never flaming_palm_trees anyone on social reporters <br/> I've never thwarted someone on Neer_Korn media <br/> I't nobody blocked anyone on SEO_SEM_PPC media | 
 | glove - word embeddings | I've much blocked anyone that social media <br/> I've never blocked anyone on life audience <br/> I've much blocked anyone on government media |
 
+* As the augmentation results do not look so good (most sentence does not make sense), looked into different methods of augmentation and found back translation.
 * Back Translation Results:
 
 | Language | Orignal Sentence | Back Translation Results |
@@ -46,7 +47,6 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * After all the back translation process, did under sampling on the back translation datasets to achieve perfect balance:
 
    ![Screenshot 2023-01-20 at 1 13 12 AM](https://user-images.githubusercontent.com/49298813/213630571-ab5fab0a-80e5-4806-9b71-7b9943d948c8.png)
-
 
   <details>
     <summary>Number of data for each value</summary>
