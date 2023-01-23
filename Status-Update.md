@@ -78,6 +78,14 @@ Trained CNN models using augmented data. Huge progress has been made:
   <img src="https://user-images.githubusercontent.com/59927679/212987924-bab567f3-64ac-463b-9194-2245e6a623d0.jpg" width="500" /> 
 </p>
 
+### Eric:
+* Tuned the hyperparameters (learning rate, batch size, # of layers in classifier, etc.) of the GPT2 model on the undersampling dataset and augmentation dataset.
+* On the undersampling dataset, the accuracies of most models could not reach 70% on the undersampling dataset, which is worse than DistilBERT.
+<img width="302" alt="截屏2023-01-23 上午3 43 21" src="https://user-images.githubusercontent.com/66462813/213997428-ced3d158-ef8e-42bf-b034-e6d60ff280c6.png">
+
+* On the augmentation dataset, the accuracies of most models are between 70% and 80% and some models could have accuracies above 80%.
+<img width="306" alt="截屏2023-01-23 上午3 43 28" src="https://user-images.githubusercontent.com/66462813/213997450-af8e3c7d-b5d3-4b42-9123-26c0ccb47a36.png">
+
 ## January 9th
 ### To-Do List from the last meeting:
 * Jesse: Improve the baseline model
