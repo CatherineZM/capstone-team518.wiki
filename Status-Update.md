@@ -55,6 +55,8 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
   </details>
 
+* After using the data to train the baseline model, found that there are some anomalies in the data (i.e. weird symbols causing invalid input). After looking into the cause, found that it was because of the choice of back translation medium language. Originally used in Arabic, Chinese and Germany, it was producing weird symbols. Re-running the process using French, Chinese and Germany.
+
 ### Jesse:
 Trained CNN models using augmented data. Huge progress has been made:
 * All models now have normal learning curves:
