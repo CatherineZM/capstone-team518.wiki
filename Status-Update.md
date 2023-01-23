@@ -85,6 +85,7 @@ Trained CNN models using augmented data. Huge progress has been made:
 
 * On the augmentation dataset, the accuracies of most models are between 70% and 80% and some models could have accuracies above 80%.
 <img width="306" alt="截屏2023-01-23 上午3 43 28" src="https://user-images.githubusercontent.com/66462813/213997450-af8e3c7d-b5d3-4b42-9123-26c0ccb47a36.png">
+
 ### Scott:
 * Trained distilbert models on undersampled dataset
 ![image](https://user-images.githubusercontent.com/95060144/214084410-1c0d7b27-27fb-4484-8dfc-32ff54be4301.png)
