@@ -3,6 +3,79 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+
+### Catherine:
+#### Back Translation:
+| Category | ACHIEVEMENT | 1459 | 1450 | 2909 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1021 | 1014 | 2035 | 
+| Validation Set | 219 | 218 | 437 | 
+| Test Set | 219 | 218 | 437 | 
+| Overfit Set | 145 | 145 | 290 |
+
+| Category | BENEVOLENCE | 1868 | 1868 | 3736 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1307 | 1307 | 2614 | 
+| Validation Set | 280 | 280 | 560 | 
+| Test Set | 281 | 281 | 562 | 
+| Overfit Set | 186 | 186 | 372 |
+
+| Category | CONFORMITY | 1544 | 1544 | 3088 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1080 | 1080 | 2160 | 
+| Validation Set | 232 | 232 | 464 | 
+| Test Set | 232 | 232 | 464 | 
+| Overfit Set | 154 | 154 | 308 |
+
+| Category | HEDONISM | 1724 | 1724 | 3448 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1206 | 1206 | 2412 | 
+| Validation Set | 259 | 259 | 518 | 
+| Test Set | 259 | 259 | 518 | 
+| Overfit Set | 172 | 172 | 344 |
+
+| Category | POWER | 1332 | 1332 | 2664 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 932 | 932 | 1864 | 
+| Validation Set | 200 | 200 | 400 | 
+| Test Set | 200 | 200 | 400 | 
+| Overfit Set | 133 | 133 | 266 |
+
+| Category | SECURITY | 1500 | 1500 | 3000 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1050 | 1050 | 2100 | 
+| Validation Set | 225 | 225 | 450 | 
+| Test Set | 225 | 225 | 450 | 
+| Overfit Set | 150 | 150 | 300 |
+
+| Category | SELF-DIRECTION | 1389 | 1384 | 2773 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 972 | 968 | 1940 | 
+| Validation Set | 208 | 208 | 416 | 
+| Test Set | 209 | 208 | 417 | 
+| Overfit Set | 138 | 138 | 276 |
+
+| Category | TRADITION | 1491 | 1491 | 2982 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1043 | 1043 | 2086 | 
+| Validation Set | 224 | 224 | 448 | 
+| Test Set | 224 | 224 | 448 | 
+| Overfit Set | 149 | 149 | 298 |
+
+| Category | STIMULATION | 1683 | 1683 | 3366 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 1178 | 1178 | 2356 | 
+| Validation Set | 252 | 252 | 504 | 
+| Test Set | 253 | 253 | 506 | 
+| Overfit Set | 168 | 168 | 336 |
+
+| Category | UNIVERSALISM | 1240 | 1240 | 2480 | 
+| --------- | ------ | ----- | ----- | ----- | 
+| Training Set | 868 | 868 | 1736 | 
+| Validation Set | 186 | 186 | 372 | 
+| Test Set | 186 | 186 | 372 | 
+| Overfit Set | 124 | 124 | 248 |
+
 ## Jan 23rd
 #### To Do list from last meeting:
 * Catherine: Improve augmentation and Gradio interface
