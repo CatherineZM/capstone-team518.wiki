@@ -6,75 +6,23 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ### Catherine:
 #### Back Translation:
-| ACHIEVEMENT | 1459 | 1450 | 2909 | 
-| --------- | ------ | ----- | ----- |
-| Training Set | 1021 | 1014 | 2035 | 
-| Validation Set | 219 | 218 | 437 | 
-| Test Set | 219 | 218 | 437 | 
-| Overfit Set | 145 | 145 | 290 |
+* New back translation used languages from the same language family as English (Indo-European language family) to avoid the results being too different from the original statement.
+* Language used: French, Spanish, German and Italian.
+* Number of data after modification:
 
-| BENEVOLENCE | 1868 | 1868 | 3736 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1307 | 1307 | 2614 | 
-| Validation Set | 280 | 280 | 560 | 
-| Test Set | 281 | 281 | 562 | 
-| Overfit Set | 186 | 186 | 372 |
+  ![Screenshot 2023-01-29 at 12 12 21 AM](https://user-images.githubusercontent.com/49298813/215308483-695e19ef-cb87-494f-9094-b59e919eadf4.png)
 
-| CONFORMITY | 1544 | 1544 | 3088 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1080 | 1080 | 2160 | 
-| Validation Set | 232 | 232 | 464 | 
-| Test Set | 232 | 232 | 464 | 
-| Overfit Set | 154 | 154 | 308 |
+    <details>
+    <summary>Number of data for each value</summary>
+     <img src="https://user-images.githubusercontent.com/49298813/215308495-95a68b90-3dd0-4373-b4cf-ca9640a46471.png"/>
+  </details>
 
-| HEDONISM | 1724 | 1724 | 3448 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1206 | 1206 | 2412 | 
-| Validation Set | 259 | 259 | 518 | 
-| Test Set | 259 | 259 | 518 | 
-| Overfit Set | 172 | 172 | 344 |
+* After trying it on the CNN baseline model, Jesse discovered that there are more false positives than usual, when he tried out statements with no value on the model, it's detecting several different values:
 
-| POWER | 1332 | 1332 | 2664 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 932 | 932 | 1864 | 
-| Validation Set | 200 | 200 | 400 | 
-| Test Set | 200 | 200 | 400 | 
-| Overfit Set | 133 | 133 | 266 |
+<img src="https://user-images.githubusercontent.com/49298813/215308628-c6bd1b71-f958-465e-8ee0-49d50b7594a4.jpg"/>
 
-| SECURITY | 1500 | 1500 | 3000 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1050 | 1050 | 2100 | 
-| Validation Set | 225 | 225 | 450 | 
-| Test Set | 225 | 225 | 450 | 
-| Overfit Set | 150 | 150 | 300 |
-
-| SELF-DIRECTION | 1389 | 1384 | 2773 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 972 | 968 | 1940 | 
-| Validation Set | 208 | 208 | 416 | 
-| Test Set | 209 | 208 | 417 | 
-| Overfit Set | 138 | 138 | 276 |
-
-| TRADITION | 1491 | 1491 | 2982 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1043 | 1043 | 2086 | 
-| Validation Set | 224 | 224 | 448 | 
-| Test Set | 224 | 224 | 448 | 
-| Overfit Set | 149 | 149 | 298 |
-
-| STIMULATION | 1683 | 1683 | 3366 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 1178 | 1178 | 2356 | 
-| Validation Set | 252 | 252 | 504 | 
-| Test Set | 253 | 253 | 506 | 
-| Overfit Set | 168 | 168 | 336 |
-
-| UNIVERSALISM | 1240 | 1240 | 2480 | 
-| ------ | ----- | ----- | ----- | 
-| Training Set | 868 | 868 | 1736 | 
-| Validation Set | 186 | 186 | 372 | 
-| Test Set | 186 | 186 | 372 | 
-| Overfit Set | 124 | 124 | 248 |
+So we looked into the data again and found that some of the statements with no value in the original dataset from ValueNet make no sense (i.e: buying my SO's) so I looked into alternatives.
+* Alternative: Extract the statements with negative values from the ValueNet dataset and combine them with another dataset in which the statements have no value. Dataset used for no value statement: IMDB movie description.
 
 ## Jan 23rd
 #### To Do list from last meeting:
