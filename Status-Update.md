@@ -47,7 +47,15 @@ So we looked into the data again and found that some of the statements with no v
 * When testing the back translation models with user inputs, I noticed that it detects accurately the sentences with values, but poorly on sentences without values (a lot of false positives).
 * IMDB datasets are performing poorly. The probability outputs produced by the models are all close to 1.
 
-
+### Eric:
+* Fix an error in the training loop so that the GPT2 model could work normally, and its performance is similar with DistilBERT.
+* The accuracy of GPT2ForSequenceClassification could not be improved a lot by tuning hyperparamters, so I tried to replace the linear classifier on the head of GPT2 model with a CNN classifier, and then the accuracies were improved a lot.
+* CNN classifier structure: Two convolutional layers and one fully-connected layer. The first convolutional layer uses 384 kernels with size of [768, 2]. The second convolutional layer uses 384 layers with size of [768, 4].
+* Trained the new model on mix_neg_imdb dataset, and got the test accuracies > 85%: 
+<img width="161" alt="截屏2023-02-05 上午11 21 35" src="https://user-images.githubusercontent.com/66462813/217013486-87229718-2eed-4dda-b85a-7c30849f1ebb.png">
+* Trained the new model on backtranslation dataset, and got the test accuracies > 80%: 
+<img width="163" alt="截屏2023-01-27 上午8 07 42" src="https://user-images.githubusercontent.com/66462813/217013602-5612ad1a-d3bd-42cc-849a-ebd17d869515.png">
+* Current problem of the model: Too many false positives. Could do well in classifying statements having no values.
 
 ### Scott:
 * Working on changing the classification head that discovered by Eric
