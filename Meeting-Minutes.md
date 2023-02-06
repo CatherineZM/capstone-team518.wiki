@@ -1,3 +1,27 @@
+## Januay 23d
+
+### To-Do List for Next Meeting:
+
+#### For product:
+* Catherine: Improve augmentation by eliminating weird symbols
+* Jesse: Tune the baseline model
+* Eric: Tune the GPT2 model
+* Scott: Try BERT model and obtain accuracy to compare with GPT2 model
+
+For Scott:
+* Show results in tables & decimal points problem
+
+Difference between running it locally and on collab: 
+* Try the TPU or CPU instead of the GPU to see if the result gets better
+* Weights are randomly initialized so they can make a difference (the seed using to randomization can make a difference) 
+* Close to Never blaming hardware 
+
+For Catherine:
+* Write the script to check for weird symbols 
+
+For Eric:
+Find out what different tuning Eric did (added more layers? What layer and how different, is there activation function in there) 
+
 ## January 9th
 
 ### To-Do List for Next Meeting:
