@@ -14,7 +14,7 @@
 * Show results in tables & decimal points problem
 
 #### For Jesse:
-#### Difference between running it locally and on collab: 
+Difference between running it locally and on collab: 
 * Try the TPU or CPU instead of the GPU to see if the result gets better
 * Weights are randomly initialized so they can make a difference (the seed using to randomization can make a difference) 
 * Close to Never blaming hardware 
