@@ -58,7 +58,7 @@ So we looked into the data again and found that some of the statements with no v
 * Trained the new model on backtranslation dataset, and got the test accuracies > 80%: 
 <img width="163" alt="截屏2023-01-27 上午8 07 42" src="https://user-images.githubusercontent.com/66462813/217013602-5612ad1a-d3bd-42cc-849a-ebd17d869515.png">
 
-* The model performs better on mix_neg_imdb dataset than backtranslation dataset. Current problem of the model: Too many false positives. Could do well in classifying statements having no values.
+* Tried some user inputs and found that the model trained on mix_neg_imdb dataset performs better than the model trained on backtranslation dataset. Current problem of the model: Too many false positives. Could do well in classifying statements having no values.
 
 ### Scott:
 * Working on changing the classification head that discovered by Eric
