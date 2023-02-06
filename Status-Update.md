@@ -24,6 +24,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 So we looked into the data again and found that some of the statements with no value in the original dataset from ValueNet make no sense (i.e: buying my SO's) so I looked into alternatives.
 * Alternative: Extract the statements with negative values from the ValueNet dataset and combine them with another dataset in which the statements have no value. Dataset used for no value statement: IMDB movie description.
 
+### Scott:
+* Working on changing the classification head that discovered by Eric
+
 ## Jan 23rd
 #### To Do list from last meeting:
 * Catherine: Improve augmentation and Gradio interface
