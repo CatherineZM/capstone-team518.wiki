@@ -3,6 +3,12 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+## Feb 6th
+#### To Do list from last meeting:
+* Catherine: Improve augmentation to eliminate weird symbols
+* Jesse: Tune the baseline model
+* Eric: Tune the GPT2 model
+* Scott: Try BERT model and obtain accuracy to compare with GPT2 model
 
 ### Catherine:
 #### Back Translation:
