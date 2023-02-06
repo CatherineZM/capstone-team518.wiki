@@ -23,6 +23,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
      <img src="https://user-images.githubusercontent.com/49298813/215308495-95a68b90-3dd0-4373-b4cf-ca9640a46471.png"/>
   </details>
 
+* Added script to remove all symbols excluding commas, periods, double quotes and single quotes. Also removed leading white spaces in statements.
 * After trying it on the CNN baseline model, Jesse discovered that there are more false positives than usual, when he tried out statements with no value on the model, it's detecting several different values:
 
 <img width="700" src="https://user-images.githubusercontent.com/49298813/215308628-c6bd1b71-f958-465e-8ee0-49d50b7594a4.jpg"/>
@@ -41,7 +42,8 @@ So we looked into the data again and found that some of the statements with no v
      <img src="https://user-images.githubusercontent.com/49298813/216885045-910449d0-b1ff-46e1-a48c-dc040f9b2cff.png"/>
   </details>
 
-* Waiting for feedbacks from models.
+* As IMDB datasets are performing poorly, looked into possible cause and found that IMDB statements tend to be long (over 50 words) and original statements with value are shorter (less than 30 words). Modified IMDB statements so that the statements contain 10-20 words. 
+* Waiting for feedback on the new cropped dataset.
 
 #### User Interface:
 * Started coding the website page: [Home Page Draft](https://drive.google.com/file/d/1Ip97rixAmJUAOM-uH4g7mDJz-bJl2OkX/view?usp=share_link)
