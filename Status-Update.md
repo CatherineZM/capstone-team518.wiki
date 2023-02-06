@@ -27,7 +27,14 @@ So we looked into the data again and found that some of the statements with no v
   1. Mix of statements with negative values in ValueNet and IMDB movie description
   2. Pure IMDB movie description
 * Number of Data for new datasets: (Both datasets have the same statistics)
-  
+
+  ![Screenshot 2023-02-05 at 11 38 21 PM](https://user-images.githubusercontent.com/49298813/216884994-7b1fd3d7-67cd-4129-96c9-29a9c343fdc7.png)
+
+  <details>
+    <summary>Number of data for each value</summary>
+     <img src="https://user-images.githubusercontent.com/49298813/216885045-910449d0-b1ff-46e1-a48c-dc040f9b2cff.png"/>
+  </details>
+
 * Waiting for feedbacks from models.
 
 #### User Interface:
