@@ -50,7 +50,7 @@ So we looked into the data again and found that some of the statements with no v
 ### Eric:
 * Fix an error in the training loop so that the GPT2 model could work normally, and its performance is similar with DistilBERT.
 * The accuracy of GPT2ForSequenceClassification could not be improved a lot by tuning hyperparamters, so I tried to replace the linear classifier on the head of GPT2 model with a CNN classifier, and then the accuracies were improved a lot.
-* CNN classifier structure: Two convolutional layers and one fully-connected layer. The first convolutional layer uses 384 kernels with size of [768, 2]. The second convolutional layer uses 384 layers with size of [768, 4].
+* CNN classifier structure: Two convolutional layers and one fully-connected layer. The first convolutional layer uses 384 kernels with size of [768, 2]. The second convolutional layer uses 384 kernels with size of [768, 4].
 
 * Trained the new model on mix_neg_imdb dataset, and got the test accuracies > 85%: 
 <img width="161" alt="截屏2023-02-05 上午11 21 35" src="https://user-images.githubusercontent.com/66462813/217013486-87229718-2eed-4dda-b85a-7c30849f1ebb.png">
