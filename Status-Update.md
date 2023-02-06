@@ -40,6 +40,15 @@ So we looked into the data again and found that some of the statements with no v
 #### User Interface:
 * Started coding the website page: [Home Page Draft](https://drive.google.com/file/d/1Ip97rixAmJUAOM-uH4g7mDJz-bJl2OkX/view?usp=share_link)
 
+### Jesse:
+* Proposed new ways of data augmentation, as explained by Catherine.
+* Trained models from back translation and IMDB datasets.
+* Back translation dataset is performing better than the dataset augmented by Roberta, with most of the test accuracies over 90%. Benevolence still has the lowest accuracy(75%).
+* When testing the back translation models with user inputs, I noticed that it detects accurately the sentences with values, but poorly on sentences without values (a lot of false positives).
+* IMDB datasets are performing poorly. The probability outputs produced by the models are all close to 1.
+
+
+
 ### Scott:
 * Working on changing the classification head that discovered by Eric
 
