@@ -1,4 +1,47 @@
-## Januay 23d
+## February 6th
+
+### To-Do List for Next Meeting:
+
+#### For mock presentation:
+* Catherine: Motivation, background, project goal
+* Jesse: System Overview
+* Eric: Project requirement, progress update, summary
+* Scott: Technical design & Verification
+
+#### For product:
+* Catherine: Try splitting dataset differently (the back translation result goes to the same set as original). Complete website frames for all pages
+* Jesse: Finalize the baseline model
+* Eric: Finalize the GPT2 model
+* Scott: Before reading week, draw a conclusion about the BERT model and obtain accuracy to compare with GPT2 model. Then work on Gradio Interface used to integrate on the website
+
+### Meeting Content: 
+
+#### For Jesse:
+* Hyper parameters might be included for baseline: Threshold, the top three picks etc. 
+* The abnormal behaviour using IMDB: Sounds like there’s something broken in the process using the IMDB dataset 
+* Possible problem: the ASCII encoding, or tokenization
+  * To check: use a word in the set that works, find out the embedding value and put it in the set that doesn’t work then find if the embedding value is the same. 
+* Good example for testing: The party is on the beach. 
+
+#### For Catherine:
+* Ethical problem in the model: maybe add a disclaimer
+* Test set could be “cheating” 
+  * Solution: Put all the result sentences from back translation in the same datasets, so the test set do not see the similar sentences before
+
+#### For Eric:
+* Found the error in the training loop because of missing the zero gradient. 
+* Add the average reported in the accuracy. 
+* Count the number of parameters in the old head (i.e: weights, bias etc.) and count the number of parameters in the new head (CNN) and compare the two numbers. 
+
+* ROC curve: get rid of false positives by turning the threshold but possibly getting more false negative.
+
+#### For Scott:
+* Suggestion for user interaction: 
+  * After responding value list, ask if the user agree
+  * If the user do not agree, what is the correct value they think it is?
+  * Could add following up objective questions to get more answer from user. For example: Seems like you are into achievement, why do you think so?
+
+## January 23d
 
 ### To-Do List for Next Meeting:
 
