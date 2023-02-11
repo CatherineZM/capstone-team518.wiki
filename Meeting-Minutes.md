@@ -15,6 +15,21 @@
 * Jesse: Good pace, volume. Should look at the audience (were looking at the slides)
 * Scott: good pace, volume, hand gestures
 
+### Memo from the feedback:
+#### Catherine:
+* Connect why this project can help in motivational interviewing
+* Goal page is confusing. Leave the requirements to requirements. 
+
+#### Eric:
+* 
+
+#### Jesse:
+* System overview should dive more into the whole process. It's too general
+
+#### Scott:
+* Module-level design is confusing. The process does not make sense
+* Model training is too general, and not clear enough
+
 ## February 6th
 
 ### To-Do List for Next Meeting:
