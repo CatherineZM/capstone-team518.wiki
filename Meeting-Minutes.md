@@ -1,3 +1,20 @@
+## February 9th - Mock Presentation Feedback:
+
+### CI notes
+#### Done Well:
+* Motivation & Background: visuals are good aid to orally delivered content
+* All slides focus on keywords, contain minimal text
+
+#### Needs improvement:
+* How does the design help people quit smoking?
+* Explain how your design fits to your professor's project
+
+#### Speakers Review:
+* Catherine: Good volume, pace, and gestures
+* Eric: should come out of the podium. Good pace, could be louder
+* Jesse: Good pace, volume. Should look at the audience (were looking at the slides)
+* Scott: good pace, volume, hand gestures
+
 ## February 6th
 
 ### To-Do List for Next Meeting:
