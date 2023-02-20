@@ -28,6 +28,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * Outputs from GPT2+CNN
 
 <img width="579" alt="3163d946047a55c669796d930684994" src="https://user-images.githubusercontent.com/95060144/220200511-ad07aa2e-a71a-468c-9467-28b78aadec43.png">
+
 ![image](https://user-images.githubusercontent.com/95060144/220201822-e71e8b64-90bf-4821-b4c3-cba76ac634aa.png)
 ![image](https://user-images.githubusercontent.com/95060144/220201788-d0bfc98e-cc9f-4363-a792-59d858f9f214.png)
 ![image](https://user-images.githubusercontent.com/95060144/220201910-a4a2572b-ef67-4b71-a860-4353d641d618.png)
