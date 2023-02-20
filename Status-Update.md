@@ -3,6 +3,16 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+## Feb 20th
+### Scott
+*Early stopping is used, tuned parameters include learning rate, batch size, and freeze the transformer's parameters
+*Trained Distilbert model on back-translation, the following is the test accuracy.
+![image](https://user-images.githubusercontent.com/95060144/220200064-355699f6-778c-41fd-87a9-b8b9cca454af.png)
+*Trained Roberta model on security dataset (issue of overfitting is worse than distilbert)
+![image](https://user-images.githubusercontent.com/95060144/220199889-72beb730-f1fd-405c-bce6-cc75b847781d.png)
+*Conclusion, our primary model would be GPT2+CNN 
+
+
 ## Feb 6th
 #### To Do list from last meeting:
 * Catherine: Improve augmentation to eliminate weird symbols
