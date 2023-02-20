@@ -5,12 +5,39 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ***
 ## Feb 20th
 ### Scott
-*Early stopping is used, tuned parameters include learning rate, batch size, and freeze the transformer's parameters
-*Trained Distilbert model on back-translation, the following is the test accuracy.
+* Early stopping is used, tuned parameters include learning rate, batch size, and freeze the transformer's parameters
+* Trained Distilbert model on back-translation, the following is the test accuracy.
+
 ![image](https://user-images.githubusercontent.com/95060144/220200064-355699f6-778c-41fd-87a9-b8b9cca454af.png)
-*Trained Roberta model on security dataset (issue of overfitting is worse than distilbert)
+
+* Trained Roberta model on security dataset (issue of overfitting is worse than distilbert)
 ![image](https://user-images.githubusercontent.com/95060144/220199889-72beb730-f1fd-405c-bce6-cc75b847781d.png)
-*Conclusion, our primary model would be GPT2+CNN 
+
+* Following are comparisons between distilbert+CNN vs GPT2+CNN
+  * Outputs from DistilBert+CNN
+
+![image](https://user-images.githubusercontent.com/95060144/220200549-8600dfa4-824b-44cb-8e5d-651e0234a752.png)
+![image](https://user-images.githubusercontent.com/95060144/220201332-db72bcce-e882-4877-bcd1-0e09eb6666f2.png)
+![image](https://user-images.githubusercontent.com/95060144/220201370-63dcbcb7-85fc-4f9f-b390-ecd22106f7d3.png)
+![image](https://user-images.githubusercontent.com/95060144/220201420-791c2bb7-2ca5-42d5-832f-64e70f23ed22.png)
+![image](https://user-images.githubusercontent.com/95060144/220201449-8c72cdc3-574a-4daf-a52e-9e691bd13029.png)
+![image](https://user-images.githubusercontent.com/95060144/220201489-a591925b-4b17-4747-aa10-e248a145964c.png)
+![image](https://user-images.githubusercontent.com/95060144/220201507-10690ca1-9498-46b8-884b-47f808584d84.png)
+![image](https://user-images.githubusercontent.com/95060144/220201529-42807eb7-2062-46d3-9ede-cbf75a3c949a.png)
+
+  * Outputs from GPT2+CNN
+
+<img width="579" alt="3163d946047a55c669796d930684994" src="https://user-images.githubusercontent.com/95060144/220200511-ad07aa2e-a71a-468c-9467-28b78aadec43.png">
+![image](https://user-images.githubusercontent.com/95060144/220201822-e71e8b64-90bf-4821-b4c3-cba76ac634aa.png)
+![image](https://user-images.githubusercontent.com/95060144/220201788-d0bfc98e-cc9f-4363-a792-59d858f9f214.png)
+![image](https://user-images.githubusercontent.com/95060144/220201910-a4a2572b-ef67-4b71-a860-4353d641d618.png)
+![image](https://user-images.githubusercontent.com/95060144/220201937-ffe22131-e98c-4435-a000-e35eae6195e4.png)
+![image](https://user-images.githubusercontent.com/95060144/220201950-161ef471-2dee-48e5-b9b0-396a49a3b80c.png)
+![image](https://user-images.githubusercontent.com/95060144/220201996-aa894990-0b56-422f-969c-fa3d6de83618.png)
+![image](https://user-images.githubusercontent.com/95060144/220202019-f07f7c33-8806-40c7-bf39-ec2528c9f79c.png)
+![image](https://user-images.githubusercontent.com/95060144/220202045-24030fb6-0e30-4bb4-b211-2e9c38911f6e.png)
+
+* Conclusion, our primary model would be GPT2+CNN 
 
 
 ## Feb 6th
