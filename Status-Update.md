@@ -6,11 +6,14 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ## Feb 20th
 ### Scott
 * Early stopping is used, tuned parameters include learning rate, batch size, and freeze the transformer's parameters, local or colab
-* Trained Distilbert model on back-translation, the following is the test accuracy.
+* Trained Distilbert model on back-translation, the following is the test accuracy between Distilbert+CNN and GPT2+CNN
+
+![image](https://user-images.githubusercontent.com/95060144/220416039-e0e78dfd-2a36-4ef1-9875-23db3737c0c5.png)
 
 
-* Following are comparisons between distilbert+CNN vs GPT2+CNN
+* Following are comparisons between Distilbert+CNN vs GPT2+CNN using given inputs
  
+![image](https://user-images.githubusercontent.com/95060144/220416159-146e225c-b9ca-4b6d-873c-44fdc4a89ab7.png)
 
 
 ## Feb 6th
