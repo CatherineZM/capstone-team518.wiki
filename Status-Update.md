@@ -8,6 +8,8 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ### Scott
 * Programmed the skeleton of logic flow of chatbot with our models
 Chatbot Logic flow: https://4326b2882699d49193.gradio.live/
+* Logic flow of our chatbot
+https://docs.google.com/drawings/d/1IE22-FGCVOV3hWNMtp9nsN6UJOZJ_tu-zrQANOZXbmM/edit?usp=sharing
 
 ## Feb 20th
 ### Scott
