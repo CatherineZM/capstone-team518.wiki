@@ -12,8 +12,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Scott: Before reading week, draw a conclusion about the BERT model and obtain accuracy to compare with GPT2 model. Then work on Gradio Interface used to integrate on the website
 
 ### Catherine
-* Prioritized on the website: 
-  * Finished frames for most pages except the demo page
+* Prioritized on the website:
   * Finished Homepage and contents for introduction page
   * Connected website to the server, ready to view at: [mozhou.ca/value](https://mozhou.ca/value) 
 * Splitting Dataset: In progress. Finished half of the first value.
