@@ -6,10 +6,18 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ## Mar 6th
 #### To Do list from last meeting:
-* Catherine: Improve augmentation to eliminate weird symbols
-* Jesse: Tune the baseline model
-* Eric: Tune the GPT2 model
-* Scott: Try BERT model and obtain accuracy to compare with GPT2 model
+* Catherine: Try splitting dataset differently (the back translation result goes to the same set as original).     Complete website frames for all pages
+* Jesse: Finalize the baseline model
+* Eric: Finalize the GPT2 model
+* Scott: Before reading week, draw a conclusion about the BERT model and obtain accuracy to compare with GPT2 model. Then work on Gradio Interface used to integrate on the website
+
+### Catherine
+* Prioritized on the website: 
+  * Finished frames for most pages except the demo page
+  * Finished Homepage and contents for introduction page
+  * Connected website to the server, ready to view at: mozhou.ca/value 
+* Splitting Dataset: In progress. Finished half of the first value.
+
 
 ### Scott
 * Programmed the skeleton of logic flow of chatbot with our models
