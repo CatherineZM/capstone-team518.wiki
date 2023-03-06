@@ -3,6 +3,12 @@
 
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
+
+## Mar 6th
+### Scott
+* Programmed the skeleton of logic flow of chatbot with our models
+Chatbot Logic flow: https://4326b2882699d49193.gradio.live/
+
 ## Feb 20th
 ### Scott
 * Early stopping is used, tuned parameters include learning rate, batch size, and freeze the transformer's parameters, local or colab
