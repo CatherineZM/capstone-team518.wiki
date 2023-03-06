@@ -17,6 +17,13 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * Connected website to the server, ready to view at: [mozhou.ca/value](https://mozhou.ca/value) 
 * Splitting Dataset: In progress. Finished half of the first value.
 
+### Eric
+* Tune the hyperparameters of GPT2-based model (setting a very small learning rate for the GPT2 pre-trained model), and the performance of some models were improved:
+  * Benevolence: Accuracy increased from 85% to 87%. False positive was reduced. 
+  * Hedonism: False positive was reduced.
+  * Security: Accuracy increased from 86% to 88%. 
+  * Universalism: False positive was reduced. 
+* Implemented a function that can detect if the input statement is in English.
 
 ### Scott
 * Programmed the skeleton of logic flow of chatbot with our models
