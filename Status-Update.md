@@ -11,6 +11,12 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Eric: Finalize the GPT2 model
 * Scott: Before reading week, draw a conclusion about the BERT model and obtain accuracy to compare with GPT2 model. Then work on Gradio Interface used to integrate on the website
 
+### Jesse
+* Implemented a function to get the best threshold value for all ten models, ranging from 0.50 to 0.99
+* Validation accuracy and test accuracy of all ten models increased ~2%.
+* False positives on user inputs without values reduced.
+
+
 ### Catherine
 * Prioritized on the website:
   * Finished Homepage and contents for introduction page
