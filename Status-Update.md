@@ -15,7 +15,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Prioritized on the website: 
   * Finished frames for most pages except the demo page
   * Finished Homepage and contents for introduction page
-  * Connected website to the server, ready to view at: [mozhou.ca/value](mozhou.ca/value) 
+  * Connected website to the server, ready to view at: [mozhou.ca/value](https://mozhou.ca/value) 
 * Splitting Dataset: In progress. Finished half of the first value.
 
 
