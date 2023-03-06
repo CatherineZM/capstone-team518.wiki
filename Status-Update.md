@@ -14,7 +14,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ### Jesse
 * Implemented a function to get the best threshold value for all ten models, ranging from 0.50 to 0.99
 * Validation accuracy and test accuracy of all ten models increased ~2%.
-* False positives on user inputs without values reduced.
+* False positives on user inputs without values noticably reduced.
 
 
 ### Catherine
