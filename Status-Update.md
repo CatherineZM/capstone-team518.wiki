@@ -5,6 +5,12 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ***
 
 ## Mar 6th
+#### To Do list from last meeting:
+* Catherine: Improve augmentation to eliminate weird symbols
+* Jesse: Tune the baseline model
+* Eric: Tune the GPT2 model
+* Scott: Try BERT model and obtain accuracy to compare with GPT2 model
+
 ### Scott
 * Programmed the skeleton of logic flow of chatbot with our models
 Chatbot Logic flow: https://4326b2882699d49193.gradio.live/
