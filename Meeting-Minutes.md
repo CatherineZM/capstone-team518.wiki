@@ -20,15 +20,15 @@
 * Average all 10 models to get the average accuracy on the models. Also, get the F1 score as well. Compare the baseline and the primary model of the two statics
 
 #### For the team:
-What can we do afterwards?
-    * There’s a bot asking people about quitting smoking. The content can be used on our model and get the values out of our models. But we need manpower to verify the value detection in it. 
-    * This bot can be used in every kind of therapy. 
-    * Have a discussion about whether we want to do this or not.
+##### What can we do afterwards?
+* There’s a bot asking people about quitting smoking. The content can be used on our model and get the values out of our models. But we need manpower to verify the value detection in it. 
+* This bot can be used in every kind of therapy. 
+* Have a discussion about whether we want to do this or not.
 
-* Try merging everything and test it out. 
+***
 
-* Talk through the conflict and discuss about it. 
-
+* Try merging everything and testing it out. 
+* Talk through the conflict and discuss it.
 
 ## February 9th - Mock Presentation Feedback:
 
