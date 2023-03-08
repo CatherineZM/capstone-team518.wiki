@@ -1,3 +1,35 @@
+## March 6th
+
+### To-Do List for Next Meeting:
+
+#### For mock presentation:
+* Catherine: Motivation, background, project goal
+* Jesse: System Overview, Module Level Design
+* Eric: Project requirement, progress update, summary
+* Scott: Model Training, Design Verification 
+
+#### For product:
+* Catherine: Keep working on the website
+* Jesse: Work on the code for the chatbot flow
+* Eric: Finalize the GPT2 model
+* Scott: Work on scaling the Gradio
+
+### Meeting Content: 
+
+#### For Jesse & Eric:
+* Average all 10 models to get the average accuracy on the models. Also, get the F1 score as well. Compare the baseline and the primary model of the two statics
+
+#### For the team:
+What can we do afterwards?
+    * There’s a bot asking people about quitting smoking. The content can be used on our model and get the values out of our models. But we need manpower to verify the value detection in it. 
+    * This bot can be used in every kind of therapy. 
+    * Have a discussion about whether we want to do this or not.
+
+* Try merging everything and test it out. 
+
+* Talk through the conflict and discuss about it. 
+
+
 ## February 9th - Mock Presentation Feedback:
 
 ### CI notes
