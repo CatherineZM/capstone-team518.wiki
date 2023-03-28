@@ -1,3 +1,22 @@
+## Final Report Distribution:
+
+1. Catherine: 
+   * executive summary
+   * introduction
+
+2. Jesse: 
+   * final design - system level overview
+   * final design - System block diagram
+   * final design - Module-level descriptions and designs
+
+3. Eric:
+   * final design - Assessment of final design
+   * testing & verification - test 1 & 2
+
+4. Scott:
+   * testing & verification - test 3 & 4
+   * summary
+
 ## March 6th
 
 ### To-Do List for Next Meeting:
