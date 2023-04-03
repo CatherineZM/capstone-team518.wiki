@@ -13,6 +13,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 
 ### Jesse
 * Integrated Q&A Gradio UI with latest GPT2 model
+* Updated GPT2 models to use the ideal thresholds found by Eric
 
 ### Catherine
 * Finished the website: [mozhou.ca/value](https://mozhou.ca/value) Since last meeting, did the following:
