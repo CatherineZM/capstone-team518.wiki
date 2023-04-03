@@ -11,6 +11,9 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Eric: Finalize the GPT2 model
 * Scott: Work on scaling the Gradio
 
+### Jesse
+* Integrated Q&A Gradio UI with latest GPT2 model
+
 ### Catherine
 * Finished the website: [mozhou.ca/value](https://mozhou.ca/value) Since last meeting, did the following:
   * Product page content and styling
