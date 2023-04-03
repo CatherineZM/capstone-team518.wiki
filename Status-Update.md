@@ -18,6 +18,8 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * About us page content and styling
   * Used free tool to design the logo
 
+###
+* Finished development of gradio interface with users
 ## March 6th
 #### To Do list from last meeting:
 * Catherine: Try splitting dataset differently (the back translation result goes to the same set as original). Complete website frames for all pages
