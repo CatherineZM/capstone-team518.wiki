@@ -19,7 +19,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
   * Used free tool to design the logo
 
 ### Scott
-* Finished development of gradio interface with users [gradio spaces](https://huggingface.co/spaces/loldota2iii/valueDetection) 
+* Finished development of gradio interface with users: [gradio spaces](https://huggingface.co/spaces/loldota2iii/valueDetection) 
   * Changed global states to sessional states
   * Using gradio space for permanent link
   * All the models using updated to the latest GPT2+CNN
