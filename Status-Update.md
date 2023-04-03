@@ -4,9 +4,22 @@
 Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&context=orpc
 ***
 
-## Mar 6th
+## April 3rd
 #### To Do list from last meeting:
-* Catherine: Try splitting dataset differently (the back translation result goes to the same set as original).     Complete website frames for all pages
+* Catherine: Keep working on the website
+* Jesse: Work on the code for the chatbot flow
+* Eric: Finalize the GPT2 model
+* Scott: Work on scaling the Gradio
+
+### Catherine
+* Finished the website: [mozhou.ca/value](https://mozhou.ca/value) Since last meeting, did the following:
+  * Product page content and styling
+  * About us page content and styling
+  * Used free tool to design the logo
+
+## March 6th
+#### To Do list from last meeting:
+* Catherine: Try splitting dataset differently (the back translation result goes to the same set as original). Complete website frames for all pages
 * Jesse: Finalize the baseline model
 * Eric: Finalize the GPT2 model
 * Scott: Before reading week, draw a conclusion about the BERT model and obtain accuracy to compare with GPT2 model. Then work on Gradio Interface used to integrate on the website
