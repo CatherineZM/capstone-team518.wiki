@@ -14,6 +14,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 ### Catherine
 * Finished the website: [mozhou.ca/value](https://mozhou.ca/value) Since last meeting, did the following:
   * Product page content and styling
+  * Demo page styling
   * About us page content and styling
   * Used free tool to design the logo
 
