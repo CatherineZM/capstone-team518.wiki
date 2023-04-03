@@ -22,6 +22,7 @@ Reference: https://scholarworks.gvsu.edu/cgi/viewcontent.cgi?article=1116&contex
 * Tried all thresholds ranging from 0.5 to 0.99 and found the best one for each model that could generate the highest F1-score.
 * Tested the model with the updated threshold on test dataset, and got the final average accuracy and F1-score for the GPT2-CNN models trained on ValueNet dataset and ValueNet + IMDB dataset:
 <img width="372" alt="截屏2023-04-03 上午11 17 22" src="https://user-images.githubusercontent.com/66462813/229553568-6ec5d076-0a3e-4181-92b4-f4b5a79b782e.png">
+
 * Tried many user inputs for both models, and found that the model trained on ValueNet dataset performed better and has fewer false positives than the model trained on ValueNet mixed with IMDB dataset, so we chose the model trained on ValueNet to connect with our website. 
 
 ### Scott
